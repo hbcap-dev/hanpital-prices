@@ -1,87 +1,87 @@
 {
-  "updated_at": "2026-11-30T13:56+09:00",
+  "updated_at": "2026-12-01T01:26+09:00",
   "stocks": [
     {
       "code": "005930",
       "name": "삼성전자",
       "ma20": 193635.0,
-      "price": 188200.0,
+      "price": 191100.0,
       "prev_close": 179100.0,
-      "change_pct": 5.08,
-      "market_status": "OPEN",
-      "traded_at": "2026-11-30T13:56:00+09:00",
+      "change_pct": 6.7,
+      "market_status": "CLOSE",
+      "traded_at": "2026-11-30T20:20:23+09:00",
       "source": "네이버",
-      "vs_ma20_pct": -2.81
+      "vs_ma20_pct": -1.31
     },
     {
       "code": "005500",
       "name": "삼진제약",
       "ma20": 19509.0,
-      "price": 19690.0,
+      "price": 19670.0,
       "prev_close": 19180.0,
-      "change_pct": 2.66,
-      "market_status": "OPEN",
-      "traded_at": "2026-11-30T13:56:07+09:00",
+      "change_pct": 2.55,
+      "market_status": "CLOSE",
+      "traded_at": "2026-11-30T20:20:23+09:00",
       "source": "네이버",
-      "vs_ma20_pct": 0.93
+      "vs_ma20_pct": 0.83
     },
     {
       "code": "003490",
       "name": "대한항공",
       "ma20": 30867.5,
-      "price": 31150.0,
+      "price": 31100.0,
       "prev_close": 30150.0,
-      "change_pct": 3.32,
-      "market_status": "OPEN",
-      "traded_at": "2026-11-30T13:56:23+09:00",
+      "change_pct": 3.15,
+      "market_status": "CLOSE",
+      "traded_at": "2026-11-30T20:20:23+09:00",
       "source": "네이버",
-      "vs_ma20_pct": 0.92
+      "vs_ma20_pct": 0.75
     },
     {
       "code": "379800",
       "name": "KODEX 미국S&P500",
       "ma20": 22261.2,
-      "price": 21975.0,
+      "price": 21915.0,
       "prev_close": 21990.0,
-      "change_pct": -0.07,
-      "market_status": "OPEN",
-      "traded_at": "2026-11-30T13:56:18+09:00",
+      "change_pct": -0.34,
+      "market_status": "CLOSE",
+      "traded_at": "2026-11-30T20:20:25+09:00",
       "source": "네이버",
-      "vs_ma20_pct": -1.29
+      "vs_ma20_pct": -1.56
     },
     {
       "code": "365780",
       "name": "ACE 국고채10년",
       "ma20": 86049.8,
-      "price": 86490.0,
+      "price": 86505.0,
       "prev_close": 86505.0,
-      "change_pct": -0.02,
-      "market_status": "OPEN",
-      "traded_at": "2026-11-30T13:56:21+09:00",
+      "change_pct": 0.0,
+      "market_status": "CLOSE",
+      "traded_at": "2026-11-30T20:20:20+09:00",
       "source": "네이버",
-      "vs_ma20_pct": 0.51
+      "vs_ma20_pct": 0.53
     },
     {
       "code": "148020",
       "name": "RISE 200",
       "ma20": 80474.2,
-      "price": 81115.0,
+      "price": 82020.0,
       "prev_close": 76950.0,
-      "change_pct": 5.41,
-      "market_status": "OPEN",
-      "traded_at": "2026-11-30T13:56:06+09:00",
+      "change_pct": 6.59,
+      "market_status": "CLOSE",
+      "traded_at": "2026-11-30T20:20:23+09:00",
       "source": "네이버",
-      "vs_ma20_pct": 0.8
+      "vs_ma20_pct": 1.92
     },
     {
       "code": "488770",
       "name": "KODEX 머니마켓액티브",
       "ma20": 106184.1,
-      "price": 106337.0,
+      "price": 106335.0,
       "prev_close": 106320.0,
-      "change_pct": 0.02,
-      "market_status": "OPEN",
-      "traded_at": "2026-11-30T13:56:21+09:00",
+      "change_pct": 0.01,
+      "market_status": "CLOSE",
+      "traded_at": "2026-11-30T20:20:20+09:00",
       "source": "네이버",
       "vs_ma20_pct": 0.14
     }
@@ -89,19 +89,19 @@
   "markets": [
     {
       "name": "코스피",
-      "price": 5155.11,
+      "price": 5221.17,
       "prev_close": 4915.68,
-      "change_pct": 4.87,
-      "market_status": "OPEN",
-      "traded_at": "2026-11-30T13:55:00+09:00",
+      "change_pct": 6.21,
+      "market_status": "CLOSE",
+      "traded_at": "2026-11-30T20:15:00+09:00",
       "source": "네이버"
     },
     {
       "name": "원/달러",
-      "price": 1329.3199462890625,
-      "prev_close": 1343.530029296875,
-      "change_pct": -1.06,
-      "traded_at": "2026-11-30T13:56+09:00",
+      "price": 1326.22998046875,
+      "prev_close": 1326.22998046875,
+      "change_pct": 0.0,
+      "traded_at": "2026-12-01T01:26+09:00",
       "source": "야후 (KRW=X, 지연)"
     },
     {
