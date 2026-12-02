@@ -1,7 +1,139 @@
 {
-  "updated_at": "2026-12-01T19:12+09:00",
-  "window": "20261124~20261201",
+  "updated_at": "2026-12-03T02:02+09:00",
+  "window": "20261126~20261203",
   "items": [
+    {
+      "code": "003490",
+      "name": "대한항공",
+      "group": "보유",
+      "rcept_dt": "20261202",
+      "report_nm": "[첨부정정]주요사항보고서(회사합병결정)",
+      "flr_nm": "대한항공",
+      "rcept_no": "20261202000427",
+      "rm": "",
+      "important": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000427"
+    },
+    {
+      "code": "005930",
+      "name": "삼성전자",
+      "group": "보유",
+      "rcept_dt": "20261202",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "정다운",
+      "rcept_no": "20261202000438",
+      "rm": "",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000438"
+    },
+    {
+      "code": "005930",
+      "name": "삼성전자",
+      "group": "보유",
+      "rcept_dt": "20261202",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "이병현",
+      "rcept_no": "20261202000255",
+      "rm": "",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000255"
+    },
+    {
+      "code": "005930",
+      "name": "삼성전자",
+      "group": "보유",
+      "rcept_dt": "20261202",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "김태섭",
+      "rcept_no": "20261202000059",
+      "rm": "",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000059"
+    },
+    {
+      "code": "005930",
+      "name": "삼성전자",
+      "group": "보유",
+      "rcept_dt": "20261202",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "황이태",
+      "rcept_no": "20261202000050",
+      "rm": "",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000050"
+    },
+    {
+      "code": "005930",
+      "name": "삼성전자",
+      "group": "보유",
+      "rcept_dt": "20261202",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "이인영",
+      "rcept_no": "20261202000003",
+      "rm": "",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000003"
+    },
+    {
+      "code": "005930",
+      "name": "삼성전자",
+      "group": "보유",
+      "rcept_dt": "20261202",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "부좌영",
+      "rcept_no": "20261201000441",
+      "rm": "",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000441"
+    },
+    {
+      "code": "003490",
+      "name": "대한항공",
+      "group": "보유",
+      "rcept_dt": "20261202",
+      "report_nm": "기타경영사항(자율공시)",
+      "flr_nm": "대한항공",
+      "rcept_no": "20261202800686",
+      "rm": "유",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800686"
+    },
+    {
+      "code": "003490",
+      "name": "대한항공",
+      "group": "보유",
+      "rcept_dt": "20261202",
+      "report_nm": "특수관계인과의내부거래",
+      "flr_nm": "대한항공",
+      "rcept_no": "20261202000437",
+      "rm": "공",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000437"
+    },
+    {
+      "code": "003490",
+      "name": "대한항공",
+      "group": "보유",
+      "rcept_dt": "20261202",
+      "report_nm": "특수관계인에대한증여",
+      "flr_nm": "대한항공",
+      "rcept_no": "20261202000436",
+      "rm": "공",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000436"
+    },
+    {
+      "code": "003490",
+      "name": "대한항공",
+      "group": "보유",
+      "rcept_dt": "20261202",
+      "report_nm": "기타경영사항(자율공시)",
+      "flr_nm": "대한항공",
+      "rcept_no": "20261202800613",
+      "rm": "유",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800613"
+    },
     {
       "code": "005930",
       "name": "삼성전자",
@@ -867,16 +999,16 @@
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000247"
     },
     {
-      "code": "009540",
-      "name": "HD한국조선해양",
+      "code": "357780",
+      "name": "솔브레인",
       "group": "후보",
       "rcept_dt": "20261201",
-      "report_nm": "최대주주등소유주식변동신고서",
-      "flr_nm": "HD한국조선해양",
-      "rcept_no": "20261201800605",
-      "rm": "유",
+      "report_nm": "자기주식처분결과보고서",
+      "flr_nm": "솔브레인",
+      "rcept_no": "20261201000322",
+      "rm": "",
       "important": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800605"
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000322"
     },
     {
       "code": "034020",
@@ -889,6 +1021,18 @@
       "rm": "유",
       "important": true,
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800764"
+    },
+    {
+      "code": "000720",
+      "name": "현대건설",
+      "group": "후보",
+      "rcept_dt": "20261130",
+      "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+      "flr_nm": "현대건설",
+      "rcept_no": "20261130800330",
+      "rm": "유",
+      "important": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800330"
     },
     {
       "code": "000150",
@@ -927,160 +1071,256 @@
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800411"
     },
     {
-      "code": "064350",
-      "name": "현대로템",
+      "code": "357780",
+      "name": "솔브레인",
       "group": "후보",
-      "rcept_dt": "20261125",
+      "rcept_dt": "20261126",
       "report_nm": "주요사항보고서(자기주식처분결정)",
-      "flr_nm": "현대로템",
-      "rcept_no": "20261125000244",
+      "flr_nm": "솔브레인",
+      "rcept_no": "20261126000770",
       "rm": "",
       "important": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000244"
-    },
-    {
-      "code": "329180",
-      "name": "HD현대중공업",
-      "group": "후보",
-      "rcept_dt": "20261125",
-      "report_nm": "최대주주등소유주식변동신고서",
-      "flr_nm": "HD현대중공업",
-      "rcept_no": "20261125800279",
-      "rm": "유",
-      "important": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800279"
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000770"
     },
     {
       "code": "096770",
       "name": "SK이노베이션",
       "group": "후보",
-      "rcept_dt": "20261125",
-      "report_nm": "[첨부정정]증권신고서(합병)",
+      "rcept_dt": "20261202",
+      "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래",
       "flr_nm": "SK이노베이션",
-      "rcept_no": "20261125000711",
+      "rcept_no": "20261202000294",
+      "rm": "공",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000294"
+    },
+    {
+      "code": "357780",
+      "name": "솔브레인",
+      "group": "후보",
+      "rcept_dt": "20261202",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "박대현",
+      "rcept_no": "20261202000320",
       "rm": "",
-      "important": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000711"
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000320"
     },
     {
-      "code": "096770",
-      "name": "SK이노베이션",
+      "code": "357780",
+      "name": "솔브레인",
       "group": "후보",
-      "rcept_dt": "20261125",
-      "report_nm": "[첨부정정]증권신고서(합병)",
-      "flr_nm": "SK이노베이션",
-      "rcept_no": "20261125000702",
-      "rm": "정",
-      "important": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000702"
-    },
-    {
-      "code": "096770",
-      "name": "SK이노베이션",
-      "group": "후보",
-      "rcept_dt": "20261125",
-      "report_nm": "[기재정정]증권신고서(합병)",
-      "flr_nm": "SK이노베이션",
-      "rcept_no": "20261125000677",
-      "rm": "정",
-      "important": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000677"
-    },
-    {
-      "code": "096770",
-      "name": "SK이노베이션",
-      "group": "후보",
-      "rcept_dt": "20261125",
-      "report_nm": "[기재정정]주요사항보고서(회사합병결정)",
-      "flr_nm": "SK이노베이션",
-      "rcept_no": "20261125000599",
+      "rcept_dt": "20261202",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "김민찬",
+      "rcept_no": "20261202000303",
       "rm": "",
-      "important": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000599"
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000303"
     },
     {
-      "code": "042660",
-      "name": "한화오션",
+      "code": "357780",
+      "name": "솔브레인",
       "group": "후보",
-      "rcept_dt": "20261125",
-      "report_nm": "투자판단관련주요경영사항",
-      "flr_nm": "한화오션",
-      "rcept_no": "20261125800748",
-      "rm": "유",
-      "important": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800748"
+      "rcept_dt": "20261202",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "이하수",
+      "rcept_no": "20261202000301",
+      "rm": "",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000301"
     },
     {
-      "code": "267250",
-      "name": "HD현대",
+      "code": "357780",
+      "name": "솔브레인",
       "group": "후보",
-      "rcept_dt": "20261125",
-      "report_nm": "최대주주등소유주식변동신고서",
-      "flr_nm": "HD현대",
-      "rcept_no": "20261125800602",
-      "rm": "유",
-      "important": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800602"
+      "rcept_dt": "20261202",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "구민",
+      "rcept_no": "20261202000295",
+      "rm": "",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000295"
     },
     {
-      "code": "329180",
-      "name": "HD현대중공업",
+      "code": "357780",
+      "name": "솔브레인",
       "group": "후보",
-      "rcept_dt": "20261124",
-      "report_nm": "영업(잠정)실적(공정공시)",
-      "flr_nm": "HD현대중공업",
-      "rcept_no": "20261124800659",
-      "rm": "유",
-      "important": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124800659"
+      "rcept_dt": "20261202",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "유성균",
+      "rcept_no": "20261202000291",
+      "rm": "",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000291"
     },
     {
-      "code": "096770",
-      "name": "SK이노베이션",
+      "code": "357780",
+      "name": "솔브레인",
       "group": "후보",
-      "rcept_dt": "20261124",
-      "report_nm": "[기재정정]주요사항보고서(회사합병결정)",
-      "flr_nm": "SK이노베이션",
-      "rcept_no": "20261124000487",
-      "rm": "정",
-      "important": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000487"
+      "rcept_dt": "20261202",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "고기환",
+      "rcept_no": "20261202000286",
+      "rm": "",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000286"
     },
     {
-      "code": "009540",
-      "name": "HD한국조선해양",
+      "code": "357780",
+      "name": "솔브레인",
       "group": "후보",
-      "rcept_dt": "20261124",
-      "report_nm": "최대주주등소유주식변동신고서",
-      "flr_nm": "HD한국조선해양",
-      "rcept_no": "20261124800800",
-      "rm": "유",
-      "important": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124800800"
+      "rcept_dt": "20261202",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "심경재",
+      "rcept_no": "20261202000281",
+      "rm": "",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000281"
     },
     {
-      "code": "009540",
-      "name": "HD한국조선해양",
+      "code": "357780",
+      "name": "솔브레인",
       "group": "후보",
-      "rcept_dt": "20261124",
-      "report_nm": "영업(잠정)실적(공정공시)",
-      "flr_nm": "HD한국조선해양",
-      "rcept_no": "20261124800670",
-      "rm": "유",
-      "important": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124800670"
+      "rcept_dt": "20261202",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "조현우",
+      "rcept_no": "20261202000274",
+      "rm": "",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000274"
     },
     {
-      "code": "009540",
-      "name": "HD한국조선해양",
+      "code": "357780",
+      "name": "솔브레인",
       "group": "후보",
-      "rcept_dt": "20261124",
-      "report_nm": "영업(잠정)실적(공정공시)(자회사의 주요경영사항)",
-      "flr_nm": "HD한국조선해양",
-      "rcept_no": "20261124800666",
-      "rm": "유",
-      "important": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124800666"
+      "rcept_dt": "20261202",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "안정율",
+      "rcept_no": "20261202000271",
+      "rm": "",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000271"
+    },
+    {
+      "code": "357780",
+      "name": "솔브레인",
+      "group": "후보",
+      "rcept_dt": "20261202",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "김대식",
+      "rcept_no": "20261202000247",
+      "rm": "",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000247"
+    },
+    {
+      "code": "357780",
+      "name": "솔브레인",
+      "group": "후보",
+      "rcept_dt": "20261202",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "정재선",
+      "rcept_no": "20261202000243",
+      "rm": "",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000243"
+    },
+    {
+      "code": "357780",
+      "name": "솔브레인",
+      "group": "후보",
+      "rcept_dt": "20261202",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "박준성",
+      "rcept_no": "20261202000237",
+      "rm": "",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000237"
+    },
+    {
+      "code": "357780",
+      "name": "솔브레인",
+      "group": "후보",
+      "rcept_dt": "20261202",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "강준형",
+      "rcept_no": "20261202000234",
+      "rm": "",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000234"
+    },
+    {
+      "code": "357780",
+      "name": "솔브레인",
+      "group": "후보",
+      "rcept_dt": "20261202",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "김석주",
+      "rcept_no": "20261202000232",
+      "rm": "",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000232"
+    },
+    {
+      "code": "357780",
+      "name": "솔브레인",
+      "group": "후보",
+      "rcept_dt": "20261202",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "박정환",
+      "rcept_no": "20261202000226",
+      "rm": "",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000226"
+    },
+    {
+      "code": "357780",
+      "name": "솔브레인",
+      "group": "후보",
+      "rcept_dt": "20261202",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "양동성",
+      "rcept_no": "20261202000222",
+      "rm": "",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000222"
+    },
+    {
+      "code": "357780",
+      "name": "솔브레인",
+      "group": "후보",
+      "rcept_dt": "20261202",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "윤석환",
+      "rcept_no": "20261202000221",
+      "rm": "",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000221"
+    },
+    {
+      "code": "357780",
+      "name": "솔브레인",
+      "group": "후보",
+      "rcept_dt": "20261202",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "박영수",
+      "rcept_no": "20261202000215",
+      "rm": "",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000215"
+    },
+    {
+      "code": "357780",
+      "name": "솔브레인",
+      "group": "후보",
+      "rcept_dt": "20261202",
+      "report_nm": "주식등의대량보유상황보고서(일반)",
+      "flr_nm": "정지완",
+      "rcept_no": "20261202000205",
+      "rm": "",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000205"
     },
     {
       "code": "000660",
@@ -1167,18 +1407,6 @@
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001798"
     },
     {
-      "code": "006260",
-      "name": "LS",
-      "group": "후보",
-      "rcept_dt": "20261201",
-      "report_nm": "[기재정정]기타경영사항(자율공시)(자회사의 주요경영사항)",
-      "flr_nm": "LS",
-      "rcept_no": "20261201800854",
-      "rm": "유",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800854"
-    },
-    {
       "code": "267250",
       "name": "HD현대",
       "group": "후보",
@@ -1203,16 +1431,28 @@
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000351"
     },
     {
-      "code": "000150",
-      "name": "두산",
+      "code": "000720",
+      "name": "현대건설",
       "group": "후보",
-      "rcept_dt": "20261130",
-      "report_nm": "대규모기업집단현황공시[분기별공시(대표회사용)]",
-      "flr_nm": "두산",
-      "rcept_no": "20261130000382",
-      "rm": "공",
+      "rcept_dt": "20261201",
+      "report_nm": "기타경영사항(자율공시)",
+      "flr_nm": "현대건설",
+      "rcept_no": "20261201800508",
+      "rm": "유",
       "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000382"
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800508"
+    },
+    {
+      "code": "000720",
+      "name": "현대건설",
+      "group": "후보",
+      "rcept_dt": "20261201",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "김우진",
+      "rcept_no": "20261201000061",
+      "rm": "",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000061"
     },
     {
       "code": "011070",
@@ -1225,6 +1465,18 @@
       "rm": "공",
       "important": false,
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000117"
+    },
+    {
+      "code": "000150",
+      "name": "두산",
+      "group": "후보",
+      "rcept_dt": "20261130",
+      "report_nm": "대규모기업집단현황공시[분기별공시(대표회사용)]",
+      "flr_nm": "두산",
+      "rcept_no": "20261130000382",
+      "rm": "공",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000382"
     },
     {
       "code": "009150",
@@ -1383,6 +1635,30 @@
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001872"
     },
     {
+      "code": "000720",
+      "name": "현대건설",
+      "group": "후보",
+      "rcept_dt": "20261127",
+      "report_nm": "기타경영사항(종속회사의주요경영사항)",
+      "flr_nm": "현대건설",
+      "rcept_no": "20261127800797",
+      "rm": "유",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800797"
+    },
+    {
+      "code": "000720",
+      "name": "현대건설",
+      "group": "후보",
+      "rcept_dt": "20261127",
+      "report_nm": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+      "flr_nm": "현대건설",
+      "rcept_no": "20261127000839",
+      "rm": "공",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000839"
+    },
+    {
       "code": "017670",
       "name": "SK텔레콤",
       "group": "후보",
@@ -1419,280 +1695,28 @@
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000001"
     },
     {
-      "code": "047050",
-      "name": "포스코인터내셔널",
+      "code": "357780",
+      "name": "솔브레인",
       "group": "후보",
       "rcept_dt": "20261126",
-      "report_nm": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-      "flr_nm": "포스코인터내셔널",
-      "rcept_no": "20261126000008",
-      "rm": "공",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000008"
-    },
-    {
-      "code": "010120",
-      "name": "LS ELECTRIC",
-      "group": "후보",
-      "rcept_dt": "20261126",
-      "report_nm": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-      "flr_nm": "엘에스일렉트릭",
-      "rcept_no": "20261126000816",
-      "rm": "공",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000816"
-    },
-    {
-      "code": "009540",
-      "name": "HD한국조선해양",
-      "group": "후보",
-      "rcept_dt": "20261126",
-      "report_nm": "대규모기업집단현황공시[분기별공시(대표회사용)]",
-      "flr_nm": "HD한국조선해양",
-      "rcept_no": "20261126000604",
-      "rm": "공",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000604"
-    },
-    {
-      "code": "000660",
-      "name": "SK하이닉스",
-      "group": "후보",
-      "rcept_dt": "20261125",
-      "report_nm": "기업가치제고계획(자율공시)",
-      "flr_nm": "SK하이닉스",
-      "rcept_no": "20261125800766",
-      "rm": "유",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800766"
-    },
-    {
-      "code": "009150",
-      "name": "삼성전기",
-      "group": "후보",
-      "rcept_dt": "20261125",
-      "report_nm": "특수관계인과의보험거래",
-      "flr_nm": "삼성전기",
-      "rcept_no": "20261125000781",
-      "rm": "공",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000781"
-    },
-    {
-      "code": "009150",
-      "name": "삼성전기",
-      "group": "후보",
-      "rcept_dt": "20261125",
-      "report_nm": "특수관계인과의보험거래",
-      "flr_nm": "삼성전기",
-      "rcept_no": "20261125000780",
-      "rm": "공",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000780"
-    },
-    {
-      "code": "009150",
-      "name": "삼성전기",
-      "group": "후보",
-      "rcept_dt": "20261125",
-      "report_nm": "[기재정정]특수관계인과의보험거래",
-      "flr_nm": "삼성전기",
-      "rcept_no": "20261125000778",
-      "rm": "공",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000778"
-    },
-    {
-      "code": "009150",
-      "name": "삼성전기",
-      "group": "후보",
-      "rcept_dt": "20261125",
-      "report_nm": "주식소각결정",
-      "flr_nm": "삼성전기",
-      "rcept_no": "20261125800735",
-      "rm": "유",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800735"
-    },
-    {
-      "code": "064350",
-      "name": "현대로템",
-      "group": "후보",
-      "rcept_dt": "20261125",
       "report_nm": "임시주주총회결과",
-      "flr_nm": "현대로템",
-      "rcept_no": "20261125800220",
-      "rm": "유",
+      "flr_nm": "솔브레인",
+      "rcept_no": "20261126900394",
+      "rm": "코",
       "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800220"
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126900394"
     },
     {
-      "code": "329180",
-      "name": "HD현대중공업",
+      "code": "000720",
+      "name": "현대건설",
       "group": "후보",
-      "rcept_dt": "20261125",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "손동식",
-      "rcept_no": "20261125000281",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000281"
-    },
-    {
-      "code": "329180",
-      "name": "HD현대중공업",
-      "group": "후보",
-      "rcept_dt": "20261125",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "김환규",
-      "rcept_no": "20261125000231",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000231"
-    },
-    {
-      "code": "042660",
-      "name": "한화오션",
-      "group": "후보",
-      "rcept_dt": "20261125",
-      "report_nm": "풍문또는보도에대한해명",
-      "flr_nm": "한화오션",
-      "rcept_no": "20261125800147",
-      "rm": "유",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800147"
-    },
-    {
-      "code": "006260",
-      "name": "LS",
-      "group": "후보",
-      "rcept_dt": "20261125",
-      "report_nm": "대규모기업집단현황공시[분기별공시(대표회사용)]",
-      "flr_nm": "LS",
-      "rcept_no": "20261125000760",
+      "rcept_dt": "20261126",
+      "report_nm": "특수관계인으로부터주식의취득",
+      "flr_nm": "현대건설",
+      "rcept_no": "20261126000699",
       "rm": "공",
       "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000760"
-    },
-    {
-      "code": "267250",
-      "name": "HD현대",
-      "group": "후보",
-      "rcept_dt": "20261125",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "금석호",
-      "rcept_no": "20261125000662",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000662"
-    },
-    {
-      "code": "267250",
-      "name": "HD현대",
-      "group": "후보",
-      "rcept_dt": "20261125",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "장혁진",
-      "rcept_no": "20261125000617",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000617"
-    },
-    {
-      "code": "267250",
-      "name": "HD현대",
-      "group": "후보",
-      "rcept_dt": "20261125",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "송명준",
-      "rcept_no": "20261125000530",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000530"
-    },
-    {
-      "code": "267250",
-      "name": "HD현대",
-      "group": "후보",
-      "rcept_dt": "20261125",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "남궁훈",
-      "rcept_no": "20261125000521",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000521"
-    },
-    {
-      "code": "084370",
-      "name": "유진테크",
-      "group": "후보",
-      "rcept_dt": "20261124",
-      "report_nm": "주식등의대량보유상황보고서(약식)",
-      "flr_nm": "JPMorganAssetManagement(AsiaPacific)Limited",
-      "rcept_no": "20261124000340",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000340"
-    },
-    {
-      "code": "329180",
-      "name": "HD현대중공업",
-      "group": "후보",
-      "rcept_dt": "20261124",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "주원호",
-      "rcept_no": "20261124000188",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000188"
-    },
-    {
-      "code": "329180",
-      "name": "HD현대중공업",
-      "group": "후보",
-      "rcept_dt": "20261124",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "여용화",
-      "rcept_no": "20261124000160",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000160"
-    },
-    {
-      "code": "329180",
-      "name": "HD현대중공업",
-      "group": "후보",
-      "rcept_dt": "20261124",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "한주석",
-      "rcept_no": "20261124000003",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000003"
-    },
-    {
-      "code": "267250",
-      "name": "HD현대",
-      "group": "후보",
-      "rcept_dt": "20261124",
-      "report_nm": "임원ㆍ주요주주특정증권등거래계획보고서",
-      "flr_nm": "정기선",
-      "rcept_no": "20261124000314",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000314"
-    },
-    {
-      "code": "267250",
-      "name": "HD현대",
-      "group": "후보",
-      "rcept_dt": "20261124",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "조영철",
-      "rcept_no": "20261124000300",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000300"
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000699"
     }
   ],
   "errors": [],
@@ -1716,16 +1740,16 @@
       "corp_code": "00113526"
     },
     {
-      "code": "000150",
-      "name": "두산",
-      "group": "후보",
-      "corp_code": "00117212"
-    },
-    {
       "code": "011070",
       "name": "LG이노텍",
       "group": "후보",
       "corp_code": "00105961"
+    },
+    {
+      "code": "000150",
+      "name": "두산",
+      "group": "후보",
+      "corp_code": "00117212"
     },
     {
       "code": "000660",
@@ -1734,16 +1758,16 @@
       "corp_code": "00164779"
     },
     {
-      "code": "009150",
-      "name": "삼성전기",
-      "group": "후보",
-      "corp_code": "00126371"
-    },
-    {
       "code": "064350",
       "name": "현대로템",
       "group": "후보",
       "corp_code": "00302926"
+    },
+    {
+      "code": "009150",
+      "name": "삼성전기",
+      "group": "후보",
+      "corp_code": "00126371"
     },
     {
       "code": "084370",
@@ -1776,12 +1800,6 @@
       "corp_code": "00631518"
     },
     {
-      "code": "319660",
-      "name": "피에스케이",
-      "group": "후보",
-      "corp_code": "01365825"
-    },
-    {
       "code": "131290",
       "name": "티에스이",
       "group": "후보",
@@ -1794,34 +1812,16 @@
       "corp_code": "00111704"
     },
     {
-      "code": "006260",
-      "name": "LS",
-      "group": "후보",
-      "corp_code": "00105952"
-    },
-    {
       "code": "267250",
       "name": "HD현대",
       "group": "후보",
       "corp_code": "01205709"
     },
     {
-      "code": "017670",
-      "name": "SK텔레콤",
+      "code": "319660",
+      "name": "피에스케이",
       "group": "후보",
-      "corp_code": "00159023"
-    },
-    {
-      "code": "047050",
-      "name": "포스코인터내셔널",
-      "group": "후보",
-      "corp_code": "00124504"
-    },
-    {
-      "code": "010120",
-      "name": "LS ELECTRIC",
-      "group": "후보",
-      "corp_code": "00105855"
+      "corp_code": "01365825"
     },
     {
       "code": "098460",
@@ -1830,10 +1830,34 @@
       "corp_code": "00579999"
     },
     {
-      "code": "009540",
-      "name": "HD한국조선해양",
+      "code": "357780",
+      "name": "솔브레인",
       "group": "후보",
-      "corp_code": "00164830"
+      "corp_code": "01489648"
+    },
+    {
+      "code": "064760",
+      "name": "티씨케이",
+      "group": "후보",
+      "corp_code": "00245472"
+    },
+    {
+      "code": "000720",
+      "name": "현대건설",
+      "group": "후보",
+      "corp_code": "00164478"
+    },
+    {
+      "code": "237690",
+      "name": "에스티팜",
+      "group": "후보",
+      "corp_code": "00871833"
+    },
+    {
+      "code": "017670",
+      "name": "SK텔레콤",
+      "group": "후보",
+      "corp_code": "00159023"
     }
   ]
 }
