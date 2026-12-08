@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T11:54+09:00",
-  "window": "20261130~20261207",
+  "updated_at": "2026-12-08T16:18+09:00",
+  "window": "20261201~20261208",
   "items": [
     {
       "code": "003490",
@@ -13,6 +13,30 @@
       "rm": "",
       "important": true,
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000427"
+    },
+    {
+      "code": "005930",
+      "name": "삼성전자",
+      "group": "보유",
+      "rcept_dt": "20261207",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "한정훈",
+      "rcept_no": "20261207000446",
+      "rm": "",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000446"
+    },
+    {
+      "code": "005930",
+      "name": "삼성전자",
+      "group": "보유",
+      "rcept_dt": "20261207",
+      "report_nm": "조회공시요구(풍문또는보도)에대한답변(미확정)",
+      "flr_nm": "삼성전자",
+      "rcept_no": "20261207800533",
+      "rm": "유",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800533"
     },
     {
       "code": "005930",
@@ -471,328 +495,52 @@
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000003"
     },
     {
-      "code": "005930",
-      "name": "삼성전자",
-      "group": "보유",
-      "rcept_dt": "20261130",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "이현수",
-      "rcept_no": "20261130001730",
+      "code": "196170",
+      "name": "알테오젠",
+      "group": "후보",
+      "rcept_dt": "20261208",
+      "report_nm": "[첨부정정]증권신고서(합병)",
+      "flr_nm": "알테오젠",
+      "rcept_no": "20261208000014",
       "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001730"
+      "important": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000014"
     },
     {
-      "code": "005930",
-      "name": "삼성전자",
-      "group": "보유",
-      "rcept_dt": "20261130",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "김효중",
-      "rcept_no": "20261130001662",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001662"
+      "code": "009150",
+      "name": "삼성전기",
+      "group": "후보",
+      "rcept_dt": "20261207",
+      "report_nm": "최대주주등소유주식변동신고서",
+      "flr_nm": "삼성전기",
+      "rcept_no": "20261207800384",
+      "rm": "유",
+      "important": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800384"
     },
     {
-      "code": "005930",
-      "name": "삼성전자",
-      "group": "보유",
-      "rcept_dt": "20261130",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "장채명",
-      "rcept_no": "20261130001648",
+      "code": "196170",
+      "name": "알테오젠",
+      "group": "후보",
+      "rcept_dt": "20261207",
+      "report_nm": "[기재정정]주요사항보고서(회사합병결정)",
+      "flr_nm": "알테오젠",
+      "rcept_no": "20261207000423",
       "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001648"
+      "important": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000423"
     },
     {
-      "code": "005930",
-      "name": "삼성전자",
-      "group": "보유",
-      "rcept_dt": "20261130",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "한상호",
-      "rcept_no": "20261130001644",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001644"
-    },
-    {
-      "code": "005930",
-      "name": "삼성전자",
-      "group": "보유",
-      "rcept_dt": "20261130",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "최제민",
-      "rcept_no": "20261130001637",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001637"
-    },
-    {
-      "code": "005930",
-      "name": "삼성전자",
-      "group": "보유",
-      "rcept_dt": "20261130",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "임미정",
-      "rcept_no": "20261130001554",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001554"
-    },
-    {
-      "code": "005930",
-      "name": "삼성전자",
-      "group": "보유",
-      "rcept_dt": "20261130",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "최준헌",
-      "rcept_no": "20261130001537",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001537"
-    },
-    {
-      "code": "005930",
-      "name": "삼성전자",
-      "group": "보유",
-      "rcept_dt": "20261130",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "임호철",
-      "rcept_no": "20261130001458",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001458"
-    },
-    {
-      "code": "005930",
-      "name": "삼성전자",
-      "group": "보유",
-      "rcept_dt": "20261130",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "배일택",
-      "rcept_no": "20261130001437",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001437"
-    },
-    {
-      "code": "005930",
-      "name": "삼성전자",
-      "group": "보유",
-      "rcept_dt": "20261130",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "최준헌",
-      "rcept_no": "20261130001419",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001419"
-    },
-    {
-      "code": "005930",
-      "name": "삼성전자",
-      "group": "보유",
-      "rcept_dt": "20261130",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "김홍규",
-      "rcept_no": "20261130001409",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001409"
-    },
-    {
-      "code": "005930",
-      "name": "삼성전자",
-      "group": "보유",
-      "rcept_dt": "20261130",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "김성은",
-      "rcept_no": "20261130001400",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001400"
-    },
-    {
-      "code": "005930",
-      "name": "삼성전자",
-      "group": "보유",
-      "rcept_dt": "20261130",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "방은숙",
-      "rcept_no": "20261130001390",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001390"
-    },
-    {
-      "code": "005930",
-      "name": "삼성전자",
-      "group": "보유",
-      "rcept_dt": "20261130",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "이동복",
-      "rcept_no": "20261130000988",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000988"
-    },
-    {
-      "code": "005930",
-      "name": "삼성전자",
-      "group": "보유",
-      "rcept_dt": "20261130",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "장종각",
-      "rcept_no": "20261130000893",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000893"
-    },
-    {
-      "code": "005930",
-      "name": "삼성전자",
-      "group": "보유",
-      "rcept_dt": "20261130",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "문혜경",
-      "rcept_no": "20261130000783",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000783"
-    },
-    {
-      "code": "005930",
-      "name": "삼성전자",
-      "group": "보유",
-      "rcept_dt": "20261130",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "심지혜",
-      "rcept_no": "20261130000607",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000607"
-    },
-    {
-      "code": "005930",
-      "name": "삼성전자",
-      "group": "보유",
-      "rcept_dt": "20261130",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "최명환",
-      "rcept_no": "20261130000500",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000500"
-    },
-    {
-      "code": "005930",
-      "name": "삼성전자",
-      "group": "보유",
-      "rcept_dt": "20261130",
-      "report_nm": "대규모기업집단현황공시[분기별공시(대표회사용)]",
-      "flr_nm": "삼성전자",
-      "rcept_no": "20261130000285",
-      "rm": "공",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000285"
-    },
-    {
-      "code": "005930",
-      "name": "삼성전자",
-      "group": "보유",
-      "rcept_dt": "20261130",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "박상수",
-      "rcept_no": "20261130000243",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000243"
-    },
-    {
-      "code": "005930",
-      "name": "삼성전자",
-      "group": "보유",
-      "rcept_dt": "20261130",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "이재훈",
-      "rcept_no": "20261130000195",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000195"
-    },
-    {
-      "code": "005930",
-      "name": "삼성전자",
-      "group": "보유",
-      "rcept_dt": "20261130",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "우용하",
-      "rcept_no": "20261130000128",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000128"
-    },
-    {
-      "code": "005930",
-      "name": "삼성전자",
-      "group": "보유",
-      "rcept_dt": "20261130",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "이철목",
-      "rcept_no": "20261130000101",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000101"
-    },
-    {
-      "code": "005930",
-      "name": "삼성전자",
-      "group": "보유",
-      "rcept_dt": "20261130",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "최하영",
-      "rcept_no": "20261130000029",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000029"
-    },
-    {
-      "code": "005930",
-      "name": "삼성전자",
-      "group": "보유",
-      "rcept_dt": "20261130",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "문종근",
-      "rcept_no": "20261130000003",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000003"
-    },
-    {
-      "code": "005930",
-      "name": "삼성전자",
-      "group": "보유",
-      "rcept_dt": "20261130",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "오승재",
-      "rcept_no": "20261130000001",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000001"
-    },
-    {
-      "code": "005930",
-      "name": "삼성전자",
-      "group": "보유",
-      "rcept_dt": "20261130",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "최진걸",
-      "rcept_no": "20261127002033",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002033"
+      "code": "196170",
+      "name": "알테오젠",
+      "group": "후보",
+      "rcept_dt": "20261207",
+      "report_nm": "[기재정정]증권신고서(합병)",
+      "flr_nm": "알테오젠",
+      "rcept_no": "20261207000414",
+      "rm": "정",
+      "important": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000414"
     },
     {
       "code": "096770",
@@ -831,16 +579,16 @@
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000247"
     },
     {
-      "code": "034020",
-      "name": "두산에너빌리티",
+      "code": "009150",
+      "name": "삼성전기",
       "group": "후보",
-      "rcept_dt": "20261130",
-      "report_nm": "단일판매ㆍ공급계약체결",
-      "flr_nm": "두산에너빌리티",
-      "rcept_no": "20261130800764",
-      "rm": "유",
-      "important": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800764"
+      "rcept_dt": "20261207",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "김종한",
+      "rcept_no": "20261207000156",
+      "rm": "",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000156"
     },
     {
       "code": "096770",
@@ -913,6 +661,18 @@
       "rm": "",
       "important": false,
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000326"
+    },
+    {
+      "code": "067310",
+      "name": "하나마이크론",
+      "group": "후보",
+      "rcept_dt": "20261202",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "장상규",
+      "rcept_no": "20261202000175",
+      "rm": "",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000175"
     },
     {
       "code": "096770",
@@ -1179,30 +939,6 @@
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800250"
     },
     {
-      "code": "329180",
-      "name": "HD현대중공업",
-      "group": "후보",
-      "rcept_dt": "20261201",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "전승호",
-      "rcept_no": "20261201000041",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000041"
-    },
-    {
-      "code": "329180",
-      "name": "HD현대중공업",
-      "group": "후보",
-      "rcept_dt": "20261201",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "설귀훈",
-      "rcept_no": "20261130001798",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001798"
-    },
-    {
       "code": "009150",
       "name": "삼성전기",
       "group": "후보",
@@ -1239,16 +975,28 @@
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000209"
     },
     {
-      "code": "098460",
-      "name": "고영",
+      "code": "329180",
+      "name": "HD현대중공업",
       "group": "후보",
       "rcept_dt": "20261201",
-      "report_nm": "주식등의대량보유상황보고서(약식)",
-      "flr_nm": "J.P.MORGANSECURITIESPLC",
-      "rcept_no": "20261201000351",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "전승호",
+      "rcept_no": "20261201000041",
       "rm": "",
       "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000351"
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000041"
+    },
+    {
+      "code": "329180",
+      "name": "HD현대중공업",
+      "group": "후보",
+      "rcept_dt": "20261201",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "설귀훈",
+      "rcept_no": "20261130001798",
+      "rm": "",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001798"
     },
     {
       "code": "402340",
@@ -1263,76 +1011,16 @@
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000267"
     },
     {
-      "code": "000150",
-      "name": "두산",
-      "group": "후보",
-      "rcept_dt": "20261130",
-      "report_nm": "대규모기업집단현황공시[분기별공시(대표회사용)]",
-      "flr_nm": "두산",
-      "rcept_no": "20261130000382",
-      "rm": "공",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000382"
-    },
-    {
-      "code": "011070",
-      "name": "LG이노텍",
-      "group": "후보",
-      "rcept_dt": "20261130",
-      "report_nm": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-      "flr_nm": "LG이노텍",
-      "rcept_no": "20261130000117",
-      "rm": "공",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000117"
-    },
-    {
-      "code": "009150",
-      "name": "삼성전기",
-      "group": "후보",
-      "rcept_dt": "20261130",
-      "report_nm": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-      "flr_nm": "삼성전기",
-      "rcept_no": "20261130000375",
-      "rm": "공",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000375"
-    },
-    {
-      "code": "034020",
-      "name": "두산에너빌리티",
-      "group": "후보",
-      "rcept_dt": "20261130",
-      "report_nm": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-      "flr_nm": "두산에너빌리티",
-      "rcept_no": "20261130001405",
-      "rm": "공",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001405"
-    },
-    {
-      "code": "042660",
-      "name": "한화오션",
-      "group": "후보",
-      "rcept_dt": "20261130",
-      "report_nm": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-      "flr_nm": "한화오션",
-      "rcept_no": "20261130000956",
-      "rm": "공",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000956"
-    },
-    {
       "code": "098460",
       "name": "고영",
       "group": "후보",
-      "rcept_dt": "20261130",
+      "rcept_dt": "20261201",
       "report_nm": "주식등의대량보유상황보고서(약식)",
       "flr_nm": "J.P.MORGANSECURITIESPLC",
-      "rcept_no": "20261130001667",
+      "rcept_no": "20261201000351",
       "rm": "",
       "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001667"
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000351"
     }
   ],
   "errors": [],
@@ -1380,10 +1068,10 @@
       "corp_code": "00105961"
     },
     {
-      "code": "329180",
-      "name": "HD현대중공업",
+      "code": "064350",
+      "name": "현대로템",
       "group": "후보",
-      "corp_code": "01390344"
+      "corp_code": "00302926"
     },
     {
       "code": "009150",
@@ -1392,16 +1080,34 @@
       "corp_code": "00126371"
     },
     {
-      "code": "064350",
-      "name": "현대로템",
+      "code": "329180",
+      "name": "HD현대중공업",
       "group": "후보",
-      "corp_code": "00302926"
+      "corp_code": "01390344"
     },
     {
       "code": "196170",
       "name": "알테오젠",
       "group": "후보",
       "corp_code": "00989619"
+    },
+    {
+      "code": "067310",
+      "name": "하나마이크론",
+      "group": "후보",
+      "corp_code": "00445054"
+    },
+    {
+      "code": "319660",
+      "name": "피에스케이",
+      "group": "후보",
+      "corp_code": "01365825"
+    },
+    {
+      "code": "034020",
+      "name": "두산에너빌리티",
+      "group": "후보",
+      "corp_code": "00159616"
     },
     {
       "code": "131290",
@@ -1416,28 +1122,22 @@
       "corp_code": "00631518"
     },
     {
-      "code": "034020",
-      "name": "두산에너빌리티",
+      "code": "039030",
+      "name": "이오테크닉스",
       "group": "후보",
-      "corp_code": "00159616"
+      "corp_code": "00246417"
     },
     {
-      "code": "319660",
-      "name": "피에스케이",
+      "code": "031980",
+      "name": "피에스케이홀딩스",
       "group": "후보",
-      "corp_code": "01365825"
+      "corp_code": "00208444"
     },
     {
       "code": "357780",
       "name": "솔브레인",
       "group": "후보",
       "corp_code": "01489648"
-    },
-    {
-      "code": "039030",
-      "name": "이오테크닉스",
-      "group": "후보",
-      "corp_code": "00246417"
     },
     {
       "code": "064760",
@@ -1452,28 +1152,16 @@
       "corp_code": "00111704"
     },
     {
-      "code": "031980",
-      "name": "피에스케이홀딩스",
-      "group": "후보",
-      "corp_code": "00208444"
-    },
-    {
-      "code": "098460",
-      "name": "고영",
-      "group": "후보",
-      "corp_code": "00579999"
-    },
-    {
       "code": "402340",
       "name": "SK스퀘어",
       "group": "후보",
       "corp_code": "01596425"
     },
     {
-      "code": "237690",
-      "name": "에스티팜",
+      "code": "098460",
+      "name": "고영",
       "group": "후보",
-      "corp_code": "00871833"
+      "corp_code": "00579999"
     }
   ]
 }
