@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-08T17:55+09:00",
+  "updated_at": "2026-12-09T04:00+09:00",
   "stocks": [
     {
       "code": "005930",
       "name": "삼성전자",
       "ma20": 190330.0,
-      "price": 186900.0,
+      "price": 186200.0,
       "prev_close": 185500.0,
-      "change_pct": 0.75,
-      "market_status": "OPEN",
-      "traded_at": "2026-12-08T17:54:23+09:00",
+      "change_pct": 0.38,
+      "market_status": "CLOSE",
+      "traded_at": "2026-12-08T20:20:22+09:00",
       "source": "네이버",
-      "vs_ma20_pct": -1.8
+      "vs_ma20_pct": -2.17
     },
     {
       "code": "005500",
       "name": "삼진제약",
       "ma20": 19340.5,
-      "price": 19520.0,
+      "price": 19560.0,
       "prev_close": 19550.0,
-      "change_pct": -0.15,
-      "market_status": "OPEN",
-      "traded_at": "2026-12-08T17:54:23+09:00",
+      "change_pct": 0.05,
+      "market_status": "CLOSE",
+      "traded_at": "2026-12-08T20:20:20+09:00",
       "source": "네이버",
-      "vs_ma20_pct": 0.93
+      "vs_ma20_pct": 1.13
     },
     {
       "code": "003490",
@@ -32,8 +32,8 @@
       "price": 31350.0,
       "prev_close": 31900.0,
       "change_pct": -1.72,
-      "market_status": "OPEN",
-      "traded_at": "2026-12-08T17:55:16+09:00",
+      "market_status": "CLOSE",
+      "traded_at": "2026-12-08T20:20:21+09:00",
       "source": "네이버",
       "vs_ma20_pct": 0.36
     },
@@ -45,7 +45,7 @@
       "prev_close": 21485.0,
       "change_pct": 0.16,
       "market_status": "CLOSE",
-      "traded_at": "2026-12-08T17:55:18+09:00",
+      "traded_at": "2026-12-08T20:20:26+09:00",
       "source": "네이버",
       "vs_ma20_pct": -2.1
     },
@@ -57,7 +57,7 @@
       "prev_close": 86330.0,
       "change_pct": 0.25,
       "market_status": "CLOSE",
-      "traded_at": "2026-12-08T17:55:18+09:00",
+      "traded_at": "2026-12-08T20:20:19+09:00",
       "source": "네이버",
       "vs_ma20_pct": 0.49
     },
@@ -69,7 +69,7 @@
       "prev_close": 81980.0,
       "change_pct": 1.78,
       "market_status": "CLOSE",
-      "traded_at": "2026-12-08T17:55:16+09:00",
+      "traded_at": "2026-12-08T20:20:20+09:00",
       "source": "네이버",
       "vs_ma20_pct": 3.7
     },
@@ -81,7 +81,7 @@
       "prev_close": 106420.0,
       "change_pct": 0.01,
       "market_status": "CLOSE",
-      "traded_at": "2026-12-08T17:55:18+09:00",
+      "traded_at": "2026-12-08T20:20:19+09:00",
       "source": "네이버",
       "vs_ma20_pct": 0.14
     }
@@ -93,15 +93,15 @@
       "prev_close": 5223.94,
       "change_pct": 2.0,
       "market_status": "CLOSE",
-      "traded_at": "2026-12-08T16:15:00+09:00",
+      "traded_at": "2026-12-08T20:15:00+09:00",
       "source": "네이버"
     },
     {
       "name": "원/달러",
-      "price": 1321.1400146484375,
-      "prev_close": 1315.9100341796875,
-      "change_pct": 0.4,
-      "traded_at": "2026-12-08T17:55+09:00",
+      "price": 1319.3900146484375,
+      "prev_close": 1319.3900146484375,
+      "change_pct": 0.0,
+      "traded_at": "2026-12-09T04:00+09:00",
       "source": "야후 (KRW=X, 지연)"
     },
     {
