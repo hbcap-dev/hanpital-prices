@@ -1,107 +1,107 @@
 {
-  "updated_at": "2026-12-12T08:53+09:00",
+  "updated_at": "2026-12-14T20:24+09:00",
   "stocks": [
     {
       "code": "005930",
       "name": "삼성전자",
-      "ma20": 186530.0,
-      "price": 179500.0,
-      "prev_close": 186900.0,
-      "change_pct": -3.96,
+      "ma20": 185585.0,
+      "price": 175200.0,
+      "prev_close": 175900.0,
+      "change_pct": -0.4,
       "market_status": "CLOSE",
-      "traded_at": "2026-12-11T20:20:23+09:00",
+      "traded_at": "2026-12-14T20:20:23+09:00",
       "source": "네이버",
-      "vs_ma20_pct": -3.77
+      "vs_ma20_pct": -5.6
     },
     {
       "code": "005500",
       "name": "삼진제약",
-      "ma20": 19298.5,
-      "price": 19430.0,
-      "prev_close": 19450.0,
-      "change_pct": -0.1,
+      "ma20": 19316.5,
+      "price": 20050.0,
+      "prev_close": 19440.0,
+      "change_pct": 3.14,
       "market_status": "CLOSE",
-      "traded_at": "2026-12-11T20:20:21+09:00",
+      "traded_at": "2026-12-14T20:20:21+09:00",
       "source": "네이버",
-      "vs_ma20_pct": 0.68
+      "vs_ma20_pct": 3.8
     },
     {
       "code": "003490",
       "name": "대한항공",
-      "ma20": 31220.0,
-      "price": 32100.0,
-      "prev_close": 31800.0,
-      "change_pct": 0.94,
+      "ma20": 31287.5,
+      "price": 33050.0,
+      "prev_close": 31300.0,
+      "change_pct": 5.59,
       "market_status": "CLOSE",
-      "traded_at": "2026-12-11T20:20:21+09:00",
+      "traded_at": "2026-12-14T20:20:21+09:00",
       "source": "네이버",
-      "vs_ma20_pct": 2.82
+      "vs_ma20_pct": 5.63
     },
     {
       "code": "379800",
       "name": "KODEX 미국S&P500",
-      "ma20": 21762.5,
-      "price": 20935.0,
-      "prev_close": 21420.0,
-      "change_pct": -2.26,
+      "ma20": 21690.0,
+      "price": 21115.0,
+      "prev_close": 20935.0,
+      "change_pct": 0.86,
       "market_status": "CLOSE",
-      "traded_at": "2026-12-11T20:20:25+09:00",
+      "traded_at": "2026-12-14T20:20:25+09:00",
       "source": "네이버",
-      "vs_ma20_pct": -3.8
+      "vs_ma20_pct": -2.65
     },
     {
       "code": "365780",
       "name": "ACE 국고채10년",
-      "ma20": 86381.0,
-      "price": 87690.0,
-      "prev_close": 87005.0,
-      "change_pct": 0.79,
+      "ma20": 86489.2,
+      "price": 87700.0,
+      "prev_close": 87690.0,
+      "change_pct": 0.01,
       "market_status": "CLOSE",
-      "traded_at": "2026-12-11T20:20:19+09:00",
+      "traded_at": "2026-12-14T20:20:19+09:00",
       "source": "네이버",
-      "vs_ma20_pct": 1.52
+      "vs_ma20_pct": 1.4
     },
     {
       "code": "148020",
       "name": "RISE 200",
-      "ma20": 80101.8,
-      "price": 79065.0,
-      "prev_close": 84050.0,
-      "change_pct": -5.93,
+      "ma20": 80096.0,
+      "price": 79865.0,
+      "prev_close": 79065.0,
+      "change_pct": 1.01,
       "market_status": "CLOSE",
-      "traded_at": "2026-12-11T20:20:21+09:00",
+      "traded_at": "2026-12-14T20:20:21+09:00",
       "source": "네이버",
-      "vs_ma20_pct": -1.29
+      "vs_ma20_pct": -0.29
     },
     {
       "code": "488770",
       "name": "KODEX 머니마켓액티브",
-      "ma20": 106325.8,
-      "price": 106470.0,
-      "prev_close": 106455.0,
-      "change_pct": 0.01,
+      "ma20": 102544.9,
+      "price": 102695.0,
+      "prev_close": 102670.0,
+      "change_pct": 0.02,
       "market_status": "CLOSE",
-      "traded_at": "2026-12-11T20:20:19+09:00",
+      "traded_at": "2026-12-14T20:20:19+09:00",
       "source": "네이버",
-      "vs_ma20_pct": 0.14
+      "vs_ma20_pct": 0.15
     }
   ],
   "markets": [
     {
       "name": "코스피",
-      "price": 5064.32,
-      "prev_close": 5351.09,
-      "change_pct": -5.36,
+      "price": 5131.24,
+      "prev_close": 5064.32,
+      "change_pct": 1.32,
       "market_status": "CLOSE",
-      "traded_at": "2026-12-11T20:15:00+09:00",
+      "traded_at": "2026-12-14T20:15:00+09:00",
       "source": "네이버"
     },
     {
       "name": "원/달러",
-      "price": 1324.969970703125,
-      "prev_close": 1324.969970703125,
-      "change_pct": 0.0,
-      "traded_at": "2026-12-12T07:21+09:00",
+      "price": 1326.3599853515625,
+      "prev_close": 1325.9100341796875,
+      "change_pct": 0.03,
+      "traded_at": "2026-12-14T20:24+09:00",
       "source": "야후 (KRW=X, 지연)"
     },
     {
