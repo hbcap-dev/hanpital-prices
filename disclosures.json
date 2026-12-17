@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T18:39+09:00",
-  "window": "20261209~20261216",
+  "updated_at": "2026-12-17T10:57+09:00",
+  "window": "20261210~20261217",
   "items": [
     {
       "code": "003490",
@@ -13,54 +13,6 @@
       "rm": "유",
       "important": true,
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801477"
-    },
-    {
-      "code": "005930",
-      "name": "삼성전자",
-      "group": "보유",
-      "rcept_dt": "20261209",
-      "report_nm": "최대주주등소유주식변동신고서",
-      "flr_nm": "삼성전자",
-      "rcept_no": "20261209800598",
-      "rm": "유",
-      "important": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800598"
-    },
-    {
-      "code": "005930",
-      "name": "삼성전자",
-      "group": "보유",
-      "rcept_dt": "20261209",
-      "report_nm": "타법인주식및출자증권취득결정",
-      "flr_nm": "삼성전자",
-      "rcept_no": "20261209800008",
-      "rm": "유",
-      "important": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800008"
-    },
-    {
-      "code": "005930",
-      "name": "삼성전자",
-      "group": "보유",
-      "rcept_dt": "20261209",
-      "report_nm": "유상증자결정(종속회사의주요경영사항)",
-      "flr_nm": "삼성전자",
-      "rcept_no": "20261209800011",
-      "rm": "유",
-      "important": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800011"
-    },
-    {
-      "code": "005930",
-      "name": "삼성전자",
-      "group": "보유",
-      "rcept_dt": "20261209",
-      "report_nm": "타법인주식및출자증권취득결정(종속회사의주요경영사항)",
-      "flr_nm": "삼성전자",
-      "rcept_no": "20261209800009",
-      "rm": "유",
-      "important": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800009"
     },
     {
       "code": "003490",
@@ -147,18 +99,6 @@
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800451"
     },
     {
-      "code": "064760",
-      "name": "티씨케이",
-      "group": "후보",
-      "rcept_dt": "20261216",
-      "report_nm": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
-      "flr_nm": "티씨케이",
-      "rcept_no": "20261216900850",
-      "rm": "코",
-      "important": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900850"
-    },
-    {
       "code": "000150",
       "name": "두산",
       "group": "후보",
@@ -195,16 +135,16 @@
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900618"
     },
     {
-      "code": "067310",
-      "name": "하나마이크론",
+      "code": "012450",
+      "name": "한화에어로스페이스",
       "group": "후보",
-      "rcept_dt": "20261214",
-      "report_nm": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정",
-      "flr_nm": "하나마이크론",
-      "rcept_no": "20261214900688",
-      "rm": "코",
+      "rcept_dt": "20261215",
+      "report_nm": "기타경영사항(자율공시)              (배당기준일 안내)",
+      "flr_nm": "한화에어로스페이스",
+      "rcept_no": "20261215801680",
+      "rm": "유",
       "important": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900688"
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801680"
     },
     {
       "code": "010950",
@@ -243,18 +183,6 @@
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210801005"
     },
     {
-      "code": "064350",
-      "name": "현대로템",
-      "group": "후보",
-      "rcept_dt": "20261209",
-      "report_nm": "[기재정정]단일판매ㆍ공급계약체결",
-      "flr_nm": "현대로템",
-      "rcept_no": "20261209800562",
-      "rm": "유",
-      "important": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800562"
-    },
-    {
       "code": "000150",
       "name": "두산",
       "group": "후보",
@@ -279,18 +207,6 @@
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801370"
     },
     {
-      "code": "009150",
-      "name": "삼성전기",
-      "group": "후보",
-      "rcept_dt": "20261216",
-      "report_nm": "주주명부폐쇄기간또는기준일설정",
-      "flr_nm": "삼성전기",
-      "rcept_no": "20261216800539",
-      "rm": "유",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800539"
-    },
-    {
       "code": "096770",
       "name": "SK이노베이션",
       "group": "후보",
@@ -301,6 +217,18 @@
       "rm": "유",
       "important": false,
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801759"
+    },
+    {
+      "code": "009150",
+      "name": "삼성전기",
+      "group": "후보",
+      "rcept_dt": "20261216",
+      "report_nm": "주주명부폐쇄기간또는기준일설정",
+      "flr_nm": "삼성전기",
+      "rcept_no": "20261216800539",
+      "rm": "유",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800539"
     },
     {
       "code": "034020",
@@ -325,18 +253,6 @@
       "rm": "코",
       "important": false,
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901274"
-    },
-    {
-      "code": "319660",
-      "name": "피에스케이",
-      "group": "후보",
-      "rcept_dt": "20261216",
-      "report_nm": "주주명부폐쇄기간또는기준일설정",
-      "flr_nm": "피에스케이",
-      "rcept_no": "20261216900102",
-      "rm": "코",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900102"
     },
     {
       "code": "035420",
@@ -375,28 +291,28 @@
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900048"
     },
     {
-      "code": "064760",
-      "name": "티씨케이",
+      "code": "319660",
+      "name": "피에스케이",
       "group": "후보",
       "rcept_dt": "20261216",
       "report_nm": "주주명부폐쇄기간또는기준일설정",
-      "flr_nm": "티씨케이",
-      "rcept_no": "20261216900831",
+      "flr_nm": "피에스케이",
+      "rcept_no": "20261216900102",
       "rm": "코",
       "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900831"
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900102"
     },
     {
-      "code": "047050",
-      "name": "포스코인터내셔널",
+      "code": "237690",
+      "name": "에스티팜",
       "group": "후보",
       "rcept_dt": "20261216",
       "report_nm": "주주명부폐쇄기간또는기준일설정",
-      "flr_nm": "포스코인터내셔널",
-      "rcept_no": "20261216801473",
-      "rm": "유",
+      "flr_nm": "에스티팜",
+      "rcept_no": "20261216900460",
+      "rm": "코",
       "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801473"
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900460"
     },
     {
       "code": "000150",
@@ -555,6 +471,18 @@
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900359"
     },
     {
+      "code": "012450",
+      "name": "한화에어로스페이스",
+      "group": "후보",
+      "rcept_dt": "20261215",
+      "report_nm": "주주명부폐쇄기간또는기준일설정",
+      "flr_nm": "한화에어로스페이스",
+      "rcept_no": "20261215801456",
+      "rm": "유",
+      "important": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801456"
+    },
+    {
       "code": "084370",
       "name": "유진테크",
       "group": "후보",
@@ -577,18 +505,6 @@
       "rm": "유",
       "important": false,
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800916"
-    },
-    {
-      "code": "067310",
-      "name": "하나마이크론",
-      "group": "후보",
-      "rcept_dt": "20261214",
-      "report_nm": "주주명부폐쇄기간또는기준일설정",
-      "flr_nm": "하나마이크론",
-      "rcept_no": "20261214900773",
-      "rm": "코",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900773"
     },
     {
       "code": "329180",
@@ -699,76 +615,16 @@
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000208"
     },
     {
-      "code": "000150",
-      "name": "두산",
+      "code": "237690",
+      "name": "에스티팜",
       "group": "후보",
-      "rcept_dt": "20261209",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "국민연금공단",
-      "rcept_no": "20261209000196",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000196"
-    },
-    {
-      "code": "000660",
-      "name": "SK하이닉스",
-      "group": "후보",
-      "rcept_dt": "20261209",
-      "report_nm": "[기재정정]임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "이상락",
-      "rcept_no": "20261209000475",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000475"
-    },
-    {
-      "code": "000660",
-      "name": "SK하이닉스",
-      "group": "후보",
-      "rcept_dt": "20261209",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "이상락",
-      "rcept_no": "20261209000448",
-      "rm": "정",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000448"
-    },
-    {
-      "code": "084370",
-      "name": "유진테크",
-      "group": "후보",
-      "rcept_dt": "20261209",
-      "report_nm": "주주명부폐쇄기간또는기준일설정",
-      "flr_nm": "유진테크",
-      "rcept_no": "20261209900346",
+      "rcept_dt": "20261210",
+      "report_nm": "기업설명회(IR)개최",
+      "flr_nm": "에스티팜",
+      "rcept_no": "20261210900345",
       "rm": "코",
       "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900346"
-    },
-    {
-      "code": "084370",
-      "name": "유진테크",
-      "group": "후보",
-      "rcept_dt": "20261209",
-      "report_nm": "주식등의대량보유상황보고서(약식)",
-      "flr_nm": "CapitalResearchandManagementCompany",
-      "rcept_no": "20261209000089",
-      "rm": "",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000089"
-    },
-    {
-      "code": "035420",
-      "name": "NAVER",
-      "group": "후보",
-      "rcept_dt": "20261209",
-      "report_nm": "공정거래자율준수프로그램운영현황(안내공시)",
-      "flr_nm": "NAVER",
-      "rcept_no": "20261209800458",
-      "rm": "유",
-      "important": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800458"
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900345"
     }
   ],
   "errors": [],
@@ -816,22 +672,16 @@
       "corp_code": "00105961"
     },
     {
-      "code": "196170",
-      "name": "알테오젠",
-      "group": "후보",
-      "corp_code": "00989619"
-    },
-    {
       "code": "064350",
       "name": "현대로템",
       "group": "후보",
       "corp_code": "00302926"
     },
     {
-      "code": "009150",
-      "name": "삼성전기",
+      "code": "196170",
+      "name": "알테오젠",
       "group": "후보",
-      "corp_code": "00126371"
+      "corp_code": "00989619"
     },
     {
       "code": "096770",
@@ -840,16 +690,16 @@
       "corp_code": "00631518"
     },
     {
-      "code": "067310",
-      "name": "하나마이크론",
-      "group": "후보",
-      "corp_code": "00445054"
-    },
-    {
       "code": "329180",
       "name": "HD현대중공업",
       "group": "후보",
       "corp_code": "01390344"
+    },
+    {
+      "code": "009150",
+      "name": "삼성전기",
+      "group": "후보",
+      "corp_code": "00126371"
     },
     {
       "code": "034020",
@@ -864,10 +714,10 @@
       "corp_code": "01489648"
     },
     {
-      "code": "402340",
-      "name": "SK스퀘어",
+      "code": "035420",
+      "name": "NAVER",
       "group": "후보",
-      "corp_code": "01596425"
+      "corp_code": "00266961"
     },
     {
       "code": "010950",
@@ -876,16 +726,10 @@
       "corp_code": "00138279"
     },
     {
-      "code": "319660",
-      "name": "피에스케이",
+      "code": "031980",
+      "name": "피에스케이홀딩스",
       "group": "후보",
-      "corp_code": "01365825"
-    },
-    {
-      "code": "035420",
-      "name": "NAVER",
-      "group": "후보",
-      "corp_code": "00266961"
+      "corp_code": "00208444"
     },
     {
       "code": "039030",
@@ -894,22 +738,34 @@
       "corp_code": "00246417"
     },
     {
-      "code": "031980",
-      "name": "피에스케이홀딩스",
+      "code": "012450",
+      "name": "한화에어로스페이스",
       "group": "후보",
-      "corp_code": "00208444"
+      "corp_code": "00126566"
     },
     {
-      "code": "064760",
-      "name": "티씨케이",
+      "code": "319660",
+      "name": "피에스케이",
       "group": "후보",
-      "corp_code": "00245472"
+      "corp_code": "01365825"
     },
     {
-      "code": "047050",
-      "name": "포스코인터내셔널",
+      "code": "237690",
+      "name": "에스티팜",
       "group": "후보",
-      "corp_code": "00124504"
+      "corp_code": "00871833"
+    },
+    {
+      "code": "402340",
+      "name": "SK스퀘어",
+      "group": "후보",
+      "corp_code": "01596425"
+    },
+    {
+      "code": "214450",
+      "name": "파마리서치",
+      "group": "후보",
+      "corp_code": "00970453"
     }
   ]
 }
