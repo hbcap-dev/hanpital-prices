@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T10:50:53+09:00",
+ "updated_at": "2026-12-24T11:00:35+09:00",
  "window_days": 4,
  "source": "Npay 증권 리서치 (stock.naver.com/research)",
  "note": "목록과 주제 태그만 저장(요약 본문은 저장하지 않음).",
@@ -7,11 +7,60 @@
   {
    "cat": "economy",
    "category": "경제분석",
+   "nid": "14164",
+   "title": "(매크로 따라잡기) 외환 수급이 주도하는 환율 방향성",
+   "brokerName": "키움증권",
+   "writeDate": "2026-12-24",
+   "readCount": "196",
+   "topics": [
+    "금리",
+    "연준",
+    "환율",
+    "달러",
+    "물가",
+    "수출",
+    "반도체",
+    "AI"
+   ],
+   "page_url": "https://stock.naver.com/research/economy"
+  },
+  {
+   "cat": "economy",
+   "category": "경제분석",
+   "nid": "14163",
+   "title": "12/24, Kiwoom Morning Letter",
+   "brokerName": "키움증권",
+   "writeDate": "2026-12-24",
+   "readCount": "271",
+   "topics": [
+    "경기 둔화",
+    "변동성",
+    "반등"
+   ],
+   "page_url": "https://stock.naver.com/research/economy"
+  },
+  {
+   "cat": "economy",
+   "category": "경제분석",
+   "nid": "14162",
+   "title": "[Global Markets Monitor] 1월 효과(January Effect)를 기대해도 될까",
+   "brokerName": "IBK투자증권",
+   "writeDate": "2026-12-24",
+   "readCount": "341",
+   "topics": [
+    "실적",
+    "정책·세제"
+   ],
+   "page_url": "https://stock.naver.com/research/economy"
+  },
+  {
+   "cat": "economy",
+   "category": "경제분석",
    "nid": "14161",
    "title": "(매크로 따라잡기) 성장의 총량보다 구성이 중요해지는 시기",
    "brokerName": "키움증권",
    "writeDate": "2026-12-23",
-   "readCount": "65",
+   "readCount": "1307",
    "topics": [
     "금리",
     "금리 인하",
@@ -35,7 +84,7 @@
    "title": "12/23, Kiwoom Morning Letter",
    "brokerName": "키움증권",
    "writeDate": "2026-12-23",
-   "readCount": "257",
+   "readCount": "1178",
    "topics": [
     "수출",
     "반도체",
@@ -50,7 +99,7 @@
    "title": "1월 Econ Signal; 변곡점을 가늠하는 주요국 긴축",
    "brokerName": "신한투자증권",
    "writeDate": "2026-12-22",
-   "readCount": "1458",
+   "readCount": "2014",
    "topics": [
     "금리",
     "금리 인상",
@@ -70,7 +119,7 @@
    "title": "12/22, Kiwoom Morning Letter",
    "brokerName": "키움증권",
    "writeDate": "2026-12-22",
-   "readCount": "1200",
+   "readCount": "1670",
    "topics": [
     "수출",
     "반도체",
@@ -85,7 +134,7 @@
    "title": "(매크로 따라잡기) 주요국 통화정책 차별화와 긴축의 변곡점",
    "brokerName": "키움증권",
    "writeDate": "2026-12-21",
-   "readCount": "1649",
+   "readCount": "2037",
    "topics": [
     "금리",
     "금리 인하",
@@ -110,7 +159,7 @@
    "title": "19년 연준 피벗 사례가 재연될 수 있다",
    "brokerName": "iM증권",
    "writeDate": "2026-12-21",
-   "readCount": "2329",
+   "readCount": "2753",
    "topics": [
     "금리",
     "금리 인상",
@@ -132,7 +181,7 @@
    "title": "수급보다 달러화",
    "brokerName": "iM증권",
    "writeDate": "2026-12-21",
-   "readCount": "1762",
+   "readCount": "2135",
    "topics": [
     "금리",
     "금리 인상",
@@ -154,7 +203,7 @@
    "title": "12/21, Kiwoom Morning Letter",
    "brokerName": "키움증권",
    "writeDate": "2026-12-21",
-   "readCount": "1476",
+   "readCount": "1810",
    "topics": [
     "반도체"
    ],
@@ -167,7 +216,7 @@
    "title": "신한 FX Check-up",
    "brokerName": "신한투자증권",
    "writeDate": "2026-12-21",
-   "readCount": "4624",
+   "readCount": "6436",
    "topics": [
     "금리 인상",
     "환율",
@@ -186,7 +235,7 @@
    "title": "신한 Econ Check-up",
    "brokerName": "신한투자증권",
    "writeDate": "2026-12-21",
-   "readCount": "4541",
+   "readCount": "6343",
    "topics": [
     "금리",
     "금리 인상",
@@ -201,11 +250,259 @@
   {
    "cat": "market",
    "category": "시황정보",
+   "nid": "38619",
+   "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.24)",
+   "brokerName": "유안타증권",
+   "writeDate": "2026-12-24",
+   "readCount": "194",
+   "topics": [
+    "금리",
+    "금리 인상",
+    "연준",
+    "물가",
+    "AI"
+   ],
+   "page_url": "https://stock.naver.com/research/market"
+  },
+  {
+   "cat": "market",
+   "category": "시황정보",
+   "nid": "38618",
+   "title": "국내주식 마감 시황 (26.12.23) - 수출통제 악재는 선반영, 비반도체 순환매 지속",
+   "brokerName": "유안타증권",
+   "writeDate": "2026-12-24",
+   "readCount": "179",
+   "topics": [
+    "금리",
+    "달러",
+    "물가",
+    "수출",
+    "반도체",
+    "AI",
+    "중국",
+    "유가",
+    "반등",
+    "지정학"
+   ],
+   "page_url": "https://stock.naver.com/research/market"
+  },
+  {
+   "cat": "market",
+   "category": "시황정보",
+   "nid": "38617",
+   "title": "[IBKS Daily] Morning Brief(261224)",
+   "brokerName": "IBK투자증권",
+   "writeDate": "2026-12-24",
+   "readCount": "305",
+   "topics": [
+    "환율",
+    "달러",
+    "수출",
+    "반도체",
+    "중국",
+    "변동성",
+    "반등"
+   ],
+   "page_url": "https://stock.naver.com/research/market"
+  },
+  {
+   "cat": "market",
+   "category": "시황정보",
+   "nid": "38616",
+   "title": "Eugene Daily Snapshot - 밤사이 반도체에 도착한 크리스마스 선물",
+   "brokerName": "유진투자증권",
+   "writeDate": "2026-12-24",
+   "readCount": "249",
+   "topics": [
+    "금리",
+    "금리 인상",
+    "연준",
+    "물가",
+    "고용",
+    "경기 둔화",
+    "수출",
+    "반도체",
+    "AI",
+    "관세·무역",
+    "중국",
+    "유가",
+    "채권",
+    "외국인 매도",
+    "변동성",
+    "반등",
+    "지정학"
+   ],
+   "page_url": "https://stock.naver.com/research/market"
+  },
+  {
+   "cat": "market",
+   "category": "시황정보",
+   "nid": "38615",
+   "title": "Daily Market Digest (12월 24일)",
+   "brokerName": "신한투자증권",
+   "writeDate": "2026-12-24",
+   "readCount": "327",
+   "topics": [
+    "물가",
+    "고용",
+    "수출",
+    "반도체",
+    "AI",
+    "관세·무역",
+    "유가",
+    "변동성",
+    "반등"
+   ],
+   "page_url": "https://stock.naver.com/research/market"
+  },
+  {
+   "cat": "market",
+   "category": "시황정보",
+   "nid": "38614",
+   "title": "Daily 신한생각 (12월 24일)",
+   "brokerName": "신한투자증권",
+   "writeDate": "2026-12-24",
+   "readCount": "341",
+   "topics": [
+    "반도체",
+    "중국",
+    "채권",
+    "실적"
+   ],
+   "page_url": "https://stock.naver.com/research/market"
+  },
+  {
+   "cat": "market",
+   "category": "시황정보",
+   "nid": "38613",
+   "title": "[Market Time] 미-중 무역 휴전 연장, 대중국 수출 통제 경계감은 지속",
+   "brokerName": "iM증권",
+   "writeDate": "2026-12-24",
+   "readCount": "288",
+   "topics": [
+    "수출",
+    "반도체",
+    "관세·무역",
+    "중국",
+    "반등",
+    "지정학"
+   ],
+   "page_url": "https://stock.naver.com/research/market"
+  },
+  {
+   "cat": "market",
+   "category": "시황정보",
+   "nid": "38612",
+   "title": "SK증권 아침에 슥_2026.12.24",
+   "brokerName": "SK증권",
+   "writeDate": "2026-12-24",
+   "readCount": "290",
+   "topics": [
+    "수출",
+    "반도체",
+    "관세·무역"
+   ],
+   "page_url": "https://stock.naver.com/research/market"
+  },
+  {
+   "cat": "market",
+   "category": "시황정보",
+   "nid": "38611",
+   "title": "12/24 KB 리서치 모닝코멘트",
+   "brokerName": "KB증권",
+   "writeDate": "2026-12-24",
+   "readCount": "581",
+   "topics": [
+    "달러",
+    "물가",
+    "경기 둔화",
+    "수출",
+    "반도체",
+    "관세·무역",
+    "중국",
+    "유가",
+    "채권",
+    "실적",
+    "지정학",
+    "부동산"
+   ],
+   "page_url": "https://stock.naver.com/research/market"
+  },
+  {
+   "cat": "market",
+   "category": "시황정보",
+   "nid": "38610",
+   "title": "SK증권 Global Carbon Market Daily_261224",
+   "brokerName": "SK증권",
+   "writeDate": "2026-12-24",
+   "readCount": "272",
+   "topics": [
+    "유가",
+    "변동성"
+   ],
+   "page_url": "https://stock.naver.com/research/market"
+  },
+  {
+   "cat": "market",
+   "category": "시황정보",
+   "nid": "38609",
+   "title": "국내 주식 마감 시황 - 겹악재에 반도체 지지부진(12월 23일)",
+   "brokerName": "신한투자증권",
+   "writeDate": "2026-12-24",
+   "readCount": "283",
+   "topics": [
+    "수출",
+    "반도체",
+    "반등",
+    "지정학"
+   ],
+   "page_url": "https://stock.naver.com/research/market"
+  },
+  {
+   "cat": "market",
+   "category": "시황정보",
+   "nid": "38608",
+   "title": "12/23 KB 리서치 장마감코멘트",
+   "brokerName": "KB증권",
+   "writeDate": "2026-12-24",
+   "readCount": "475",
+   "topics": [
+    "물가",
+    "수출",
+    "반도체",
+    "중국",
+    "유가",
+    "반등"
+   ],
+   "page_url": "https://stock.naver.com/research/market"
+  },
+  {
+   "cat": "market",
+   "category": "시황정보",
+   "nid": "38607",
+   "title": "마켓레이더 - 반도체 노이즈에도 개선된 수급(12월 23일)",
+   "brokerName": "신한투자증권",
+   "writeDate": "2026-12-23",
+   "readCount": "1062",
+   "topics": [
+    "금리 인하",
+    "수출",
+    "반도체",
+    "관세·무역",
+    "유가",
+    "반등",
+    "지정학"
+   ],
+   "page_url": "https://stock.naver.com/research/market"
+  },
+  {
+   "cat": "market",
+   "category": "시황정보",
    "nid": "38606",
    "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.23)",
    "brokerName": "유안타증권",
    "writeDate": "2026-12-23",
-   "readCount": "171",
+   "readCount": "2543",
    "topics": [
     "수출",
     "반도체",
@@ -222,7 +519,7 @@
    "title": "국내주식 마감 시황 (26.12.22) - 미 대중국 반도체 수출통제 하원 통과, 전일 상승폭 반납",
    "brokerName": "유안타증권",
    "writeDate": "2026-12-23",
-   "readCount": "125",
+   "readCount": "966",
    "topics": [
     "금리",
     "수출",
@@ -239,7 +536,7 @@
    "title": "Daily Market Digest (12월 23일)",
    "brokerName": "신한투자증권",
    "writeDate": "2026-12-23",
-   "readCount": "208",
+   "readCount": "2449",
    "topics": [
     "금리",
     "물가",
@@ -260,7 +557,7 @@
    "title": "Daily 신한생각 (12월 23일)",
    "brokerName": "신한투자증권",
    "writeDate": "2026-12-23",
-   "readCount": "234",
+   "readCount": "2510",
    "topics": [],
    "page_url": "https://stock.naver.com/research/market"
   },
@@ -271,7 +568,7 @@
    "title": "美 대중국 수출 통제 및 엔비디아 신용등급 하향 조정",
    "brokerName": "iM증권",
    "writeDate": "2026-12-23",
-   "readCount": "177",
+   "readCount": "1050",
    "topics": [
     "물가",
     "수출",
@@ -288,7 +585,7 @@
    "title": "[IBKS Daily] Morning Brief(261223)",
    "brokerName": "IBK투자증권",
    "writeDate": "2026-12-23",
-   "readCount": "297",
+   "readCount": "2411",
    "topics": [
     "환율",
     "달러",
@@ -304,7 +601,7 @@
    "title": "SK증권 아침에 슥_2026.12.23",
    "brokerName": "SK증권",
    "writeDate": "2026-12-23",
-   "readCount": "234",
+   "readCount": "1053",
    "topics": [
     "수출",
     "반도체",
@@ -313,244 +610,140 @@
    "page_url": "https://stock.naver.com/research/market"
   },
   {
-   "cat": "market",
-   "category": "시황정보",
-   "nid": "38599",
-   "title": "Eugene Daily Snapshot - 美 반도체 수출통제에 다시 멀어진 5,300pt",
-   "brokerName": "유진투자증권",
-   "writeDate": "2026-12-23",
-   "readCount": "243",
+   "cat": "invest",
+   "category": "투자전략",
+   "nid": "41244",
+   "title": "금리 5%위의 산타랠리. 이익이 금리를 이길 수 있을까?",
+   "brokerName": "대신증권",
+   "writeDate": "2026-12-24",
+   "readCount": "183",
    "topics": [
     "금리",
-    "금리 인상",
-    "경기 둔화",
-    "수출",
     "반도체",
-    "AI",
-    "중국",
-    "유가",
     "채권",
-    "외국인 매도",
-    "변동성",
-    "지정학"
+    "반등"
    ],
-   "page_url": "https://stock.naver.com/research/market"
+   "page_url": "https://stock.naver.com/research/invest"
   },
   {
-   "cat": "market",
-   "category": "시황정보",
-   "nid": "38598",
-   "title": "12/23 KB 리서치 모닝코멘트",
-   "brokerName": "KB증권",
-   "writeDate": "2026-12-23",
-   "readCount": "581",
+   "cat": "invest",
+   "category": "투자전략",
+   "nid": "41243",
+   "title": "반등 시도하는 금, 그러나 여전히 제한적일 상단",
+   "brokerName": "대신증권",
+   "writeDate": "2026-12-24",
+   "readCount": "139",
    "topics": [
     "금리",
     "금리 인상",
-    "달러",
+    "연준",
     "물가",
-    "수출",
-    "반도체",
-    "AI",
-    "관세·무역",
-    "중국",
-    "유가",
-    "채권",
-    "실적",
-    "지정학",
-    "부동산"
+    "고용"
    ],
-   "page_url": "https://stock.naver.com/research/market"
+   "page_url": "https://stock.naver.com/research/invest"
   },
   {
-   "cat": "market",
-   "category": "시황정보",
-   "nid": "38597",
-   "title": "SK증권 Global Carbon Market Daily_261223",
-   "brokerName": "SK증권",
-   "writeDate": "2026-12-23",
-   "readCount": "257",
-   "topics": [
-    "유가",
-    "지정학",
-    "정책·세제"
-   ],
-   "page_url": "https://stock.naver.com/research/market"
-  },
-  {
-   "cat": "market",
-   "category": "시황정보",
-   "nid": "38596",
-   "title": "다시 만난 20일선",
-   "brokerName": "신한투자증권",
-   "writeDate": "2026-12-23",
-   "readCount": "270",
+   "cat": "invest",
+   "category": "투자전략",
+   "nid": "41242",
+   "title": "AI 투자심리 위축 지속, 비반도체 순환매가 견인하는 KOSPI 반등",
+   "brokerName": "대신증권",
+   "writeDate": "2026-12-24",
+   "readCount": "153",
    "topics": [
     "금리",
-    "금리 인상",
-    "연준",
-    "수출",
-    "반도체"
-   ],
-   "page_url": "https://stock.naver.com/research/market"
-  },
-  {
-   "cat": "market",
-   "category": "시황정보",
-   "nid": "38595",
-   "title": "12/22 KB 리서치 장마감코멘트",
-   "brokerName": "KB증권",
-   "writeDate": "2026-12-23",
-   "readCount": "308",
-   "topics": [
-    "금리",
-    "연준",
     "경기 둔화",
     "수출",
     "반도체",
-    "AI",
-    "채권",
-    "외국인 매도"
-   ],
-   "page_url": "https://stock.naver.com/research/market"
-  },
-  {
-   "cat": "market",
-   "category": "시황정보",
-   "nid": "38594",
-   "title": "마켓레이더 - KOSPI 재차 20일선 접근(12월 22일)",
-   "brokerName": "신한투자증권",
-   "writeDate": "2026-12-22",
-   "readCount": "997",
-   "topics": [
-    "금리",
-    "금리 인상",
-    "연준",
-    "수출",
-    "반도체",
-    "AI",
-    "변동성"
-   ],
-   "page_url": "https://stock.naver.com/research/market"
-  },
-  {
-   "cat": "market",
-   "category": "시황정보",
-   "nid": "38593",
-   "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.22)",
-   "brokerName": "유안타증권",
-   "writeDate": "2026-12-22",
-   "readCount": "2680",
-   "topics": [
-    "금리",
-    "AI",
-    "채권",
-    "실적"
-   ],
-   "page_url": "https://stock.naver.com/research/market"
-  },
-  {
-   "cat": "market",
-   "category": "시황정보",
-   "nid": "38592",
-   "title": "국내주식 마감 시황 (26.12.21) - 정상회담 리시브, CES 토스, 수출 스파이크!",
-   "brokerName": "유안타증권",
-   "writeDate": "2026-12-22",
-   "readCount": "939",
-   "topics": [
-    "금리",
-    "금리 인하",
-    "금리 인상",
-    "달러",
-    "경기 둔화",
-    "수출",
-    "반도체",
-    "AI",
-    "관세·무역",
     "중국",
     "변동성",
     "반등"
    ],
-   "page_url": "https://stock.naver.com/research/market"
+   "page_url": "https://stock.naver.com/research/invest"
   },
   {
-   "cat": "market",
-   "category": "시황정보",
-   "nid": "38591",
-   "title": "Daily 신한생각 (12월 22일)",
-   "brokerName": "신한투자증권",
-   "writeDate": "2026-12-22",
-   "readCount": "2534",
+   "cat": "invest",
+   "category": "투자전략",
+   "nid": "41241",
+   "title": "12월 기말 배당, 삼성전자 주주환원 추정 - 밸류업은 할 수 있는, 하고 싶은 기업이 할 수 있는 것",
+   "brokerName": "유안타증권",
+   "writeDate": "2026-12-24",
+   "readCount": "207",
    "topics": [],
-   "page_url": "https://stock.naver.com/research/market"
+   "page_url": "https://stock.naver.com/research/invest"
   },
   {
-   "cat": "market",
-   "category": "시황정보",
-   "nid": "38590",
-   "title": "Daily Market Digest (12월 22일)",
-   "brokerName": "신한투자증권",
-   "writeDate": "2026-12-22",
-   "readCount": "2458",
+   "cat": "invest",
+   "category": "투자전략",
+   "nid": "41240",
+   "title": "[EPS LIVE #242] 최근 한 달간 주가 소외 업종은 반도체, 은행, 화장품, 음식료 등",
+   "brokerName": "한화투자증권",
+   "writeDate": "2026-12-24",
+   "readCount": "176",
    "topics": [
-    "금리",
-    "금리 인상",
+    "중국",
+    "부동산"
+   ],
+   "page_url": "https://stock.naver.com/research/invest"
+  },
+  {
+   "cat": "invest",
+   "category": "투자전략",
+   "nid": "41239",
+   "title": "[IBKS Daily] Start with IBKS(2026.12.24) 코스피, 외국인과 기관 동반 순매수에 반등",
+   "brokerName": "IBK투자증권",
+   "writeDate": "2026-12-24",
+   "readCount": "168",
+   "topics": [
     "수출",
     "반도체",
     "중국",
-    "채권",
-    "변동성",
-    "반등",
-    "실적"
+    "변동성"
    ],
-   "page_url": "https://stock.naver.com/research/market"
+   "page_url": "https://stock.naver.com/research/invest"
   },
   {
-   "cat": "market",
-   "category": "시황정보",
-   "nid": "38589",
-   "title": "Eugene Daily Snapshot - 산타 대신 아틀라스",
-   "brokerName": "유진투자증권",
-   "writeDate": "2026-12-22",
-   "readCount": "1022",
+   "cat": "invest",
+   "category": "투자전략",
+   "nid": "41238",
+   "title": "BDC 인사이트 vol.4",
+   "brokerName": "신한투자증권",
+   "writeDate": "2026-12-24",
+   "readCount": "203",
+   "topics": [],
+   "page_url": "https://stock.naver.com/research/invest"
+  },
+  {
+   "cat": "invest",
+   "category": "투자전략",
+   "nid": "41237",
+   "title": "중국발 반도체 노이즈의 이면",
+   "brokerName": "신한투자증권",
+   "writeDate": "2026-12-24",
+   "readCount": "302",
    "topics": [
-    "금리",
-    "달러",
+    "물가",
+    "경기 둔화",
     "수출",
     "반도체",
     "AI",
     "중국",
-    "유가",
-    "채권",
-    "변동성",
-    "반등",
-    "지정학"
+    "변동성"
    ],
-   "page_url": "https://stock.naver.com/research/market"
+   "page_url": "https://stock.naver.com/research/invest"
   },
   {
-   "cat": "market",
-   "category": "시황정보",
-   "nid": "38588",
-   "title": "SK증권 아침에 슥_2026.12.22",
-   "brokerName": "SK증권",
-   "writeDate": "2026-12-22",
-   "readCount": "1103",
-   "topics": [
-    "금리"
-   ],
-   "page_url": "https://stock.naver.com/research/market"
-  },
-  {
-   "cat": "market",
-   "category": "시황정보",
-   "nid": "38587",
-   "title": "12/22 KB 리서치 모닝코멘트",
-   "brokerName": "KB증권",
-   "writeDate": "2026-12-22",
-   "readCount": "1378",
+   "cat": "invest",
+   "category": "투자전략",
+   "nid": "41236",
+   "title": "12/24, 물가 부담에도 반도체주가 반등한 이유",
+   "brokerName": "키움증권",
+   "writeDate": "2026-12-24",
+   "readCount": "316",
    "topics": [
     "금리",
+    "금리 인상",
+    "연준",
     "달러",
     "물가",
     "경기 둔화",
@@ -561,11 +754,112 @@
     "중국",
     "유가",
     "채권",
-    "실적",
+    "외국인 매도",
+    "외국인 매수",
+    "변동성",
+    "반등",
     "지정학",
-    "부동산"
+    "정책·세제"
    ],
-   "page_url": "https://stock.naver.com/research/market"
+   "page_url": "https://stock.naver.com/research/invest"
+  },
+  {
+   "cat": "invest",
+   "category": "투자전략",
+   "nid": "41235",
+   "title": "12/24 달러, 인플레 경계에 상승",
+   "brokerName": "키움증권",
+   "writeDate": "2026-12-24",
+   "readCount": "240",
+   "topics": [
+    "금리",
+    "금리 인상",
+    "연준",
+    "달러",
+    "엔화",
+    "물가",
+    "경기 둔화"
+   ],
+   "page_url": "https://stock.naver.com/research/invest"
+  },
+  {
+   "cat": "invest",
+   "category": "투자전략",
+   "nid": "41234",
+   "title": "China Focus-中 기술주 불확실성 확대",
+   "brokerName": "유진투자증권",
+   "writeDate": "2026-12-24",
+   "readCount": "286",
+   "topics": [
+    "경기 둔화",
+    "수출",
+    "반도체",
+    "AI",
+    "관세·무역",
+    "중국"
+   ],
+   "page_url": "https://stock.naver.com/research/invest"
+  },
+  {
+   "cat": "invest",
+   "category": "투자전략",
+   "nid": "41233",
+   "title": "12/23 KB 리서치 장마감코멘트",
+   "brokerName": "KB증권",
+   "writeDate": "2026-12-24",
+   "readCount": "240",
+   "topics": [
+    "물가",
+    "수출",
+    "반도체",
+    "중국",
+    "유가",
+    "반등"
+   ],
+   "page_url": "https://stock.naver.com/research/invest"
+  },
+  {
+   "cat": "invest",
+   "category": "투자전략",
+   "nid": "41232",
+   "title": "AI 투자사이클, 돈의 출처를 묻다 수익성 검증에서 자금조달 검증으로",
+   "brokerName": "대신증권",
+   "writeDate": "2026-12-23",
+   "readCount": "1004",
+   "topics": [
+    "달러",
+    "경기 둔화",
+    "AI"
+   ],
+   "page_url": "https://stock.naver.com/research/invest"
+  },
+  {
+   "cat": "invest",
+   "category": "투자전략",
+   "nid": "41231",
+   "title": "대중 반도체 수출규제와 수급 부담, 하루 만에 되돌려진 상승세",
+   "brokerName": "대신증권",
+   "writeDate": "2026-12-23",
+   "readCount": "803",
+   "topics": [
+    "수출",
+    "반도체",
+    "AI",
+    "중국",
+    "외국인 매도"
+   ],
+   "page_url": "https://stock.naver.com/research/invest"
+  },
+  {
+   "cat": "invest",
+   "category": "투자전략",
+   "nid": "41230",
+   "title": "이번 주 포커 s",
+   "brokerName": "대신증권",
+   "writeDate": "2026-12-23",
+   "readCount": "2041",
+   "topics": [],
+   "page_url": "https://stock.naver.com/research/invest"
   },
   {
    "cat": "invest",
@@ -574,7 +868,7 @@
    "title": "배당락 전후 실전 전략(타이밍 콜)",
    "brokerName": "하나증권",
    "writeDate": "2026-12-23",
-   "readCount": "86",
+   "readCount": "1023",
    "topics": [
     "반도체",
     "정책·세제"
@@ -588,7 +882,7 @@
    "title": "[주황전략] 연준의 마지막 인상, 주도주 복귀의 트리거",
    "brokerName": "한화투자증권",
    "writeDate": "2026-12-23",
-   "readCount": "189",
+   "readCount": "2537",
    "topics": [
     "금리",
     "금리 인하",
@@ -609,7 +903,7 @@
    "title": "[IBKS Daily] Start with IBKS(2026.12.23) 美 대중 반도체 수출통제 법안 통과에 반도체주 하락",
    "brokerName": "IBK투자증권",
    "writeDate": "2026-12-23",
-   "readCount": "148",
+   "readCount": "850",
    "topics": [
     "수출",
     "반도체",
@@ -625,7 +919,7 @@
    "title": "2027년은 장부가 랠리의 시간",
    "brokerName": "신한투자증권",
    "writeDate": "2026-12-23",
-   "readCount": "235",
+   "readCount": "1075",
    "topics": [
     "반도체",
     "반등",
@@ -641,7 +935,7 @@
    "title": "12/23 달러, 지표 부진 속 약보합",
    "brokerName": "키움증권",
    "writeDate": "2026-12-23",
-   "readCount": "225",
+   "readCount": "867",
    "topics": [
     "금리",
     "금리 인상",
@@ -656,261 +950,170 @@
     "유가",
     "채권",
     "변동성"
-   ],
-   "page_url": "https://stock.naver.com/research/invest"
-  },
-  {
-   "cat": "invest",
-   "category": "투자전략",
-   "nid": "41224",
-   "title": "12/23, 연말에도 안심할 수 없는 증시 환경",
-   "brokerName": "키움증권",
-   "writeDate": "2026-12-23",
-   "readCount": "271",
-   "topics": [
-    "물가",
-    "수출",
-    "반도체",
-    "AI",
-    "관세·무역",
-    "중국",
-    "유가",
-    "변동성",
-    "실적",
-    "지정학"
-   ],
-   "page_url": "https://stock.naver.com/research/invest"
-  },
-  {
-   "cat": "invest",
-   "category": "투자전략",
-   "nid": "41223",
-   "title": "ETF Strategy - KOSPI 밸류에이션, 고배당주 ETF",
-   "brokerName": "유진투자증권",
-   "writeDate": "2026-12-23",
-   "readCount": "301",
-   "topics": [
-    "실적"
-   ],
-   "page_url": "https://stock.naver.com/research/invest"
-  },
-  {
-   "cat": "invest",
-   "category": "투자전략",
-   "nid": "41222",
-   "title": "반도체가 이끈 반등, 방어주였던 K-소비는 뒤로",
-   "brokerName": "유진투자증권",
-   "writeDate": "2026-12-22",
-   "readCount": "1301",
-   "topics": [
-    "반도체",
-    "AI"
-   ],
-   "page_url": "https://stock.naver.com/research/invest"
-  },
-  {
-   "cat": "invest",
-   "category": "투자전략",
-   "nid": "41221",
-   "title": "[전략 COMMENT] 저가 매력을 짓누르는 공포 심리",
-   "brokerName": "SK증권",
-   "writeDate": "2026-12-22",
-   "readCount": "1267",
-   "topics": [
-    "경기 둔화",
-    "반도체",
-    "AI"
-   ],
-   "page_url": "https://stock.naver.com/research/invest"
-  },
-  {
-   "cat": "invest",
-   "category": "투자전략",
-   "nid": "41220",
-   "title": "[Quant Comment] 산타 KOSDAQ",
-   "brokerName": "유안타증권",
-   "writeDate": "2026-12-22",
-   "readCount": "964",
-   "topics": [],
-   "page_url": "https://stock.naver.com/research/invest"
-  },
-  {
-   "cat": "invest",
-   "category": "투자전략",
-   "nid": "41219",
-   "title": "[New K-ETF] 미국 코어 반도체 액티브",
-   "brokerName": "하나증권",
-   "writeDate": "2026-12-22",
-   "readCount": "913",
-   "topics": [
-    "달러",
-    "반도체",
-    "AI",
-    "실적"
-   ],
-   "page_url": "https://stock.naver.com/research/invest"
-  },
-  {
-   "cat": "invest",
-   "category": "투자전략",
-   "nid": "41218",
-   "title": "[New K-ETF] 미국 S&P500 액티브",
-   "brokerName": "하나증권",
-   "writeDate": "2026-12-22",
-   "readCount": "891",
-   "topics": [
-    "달러",
-    "AI"
-   ],
-   "page_url": "https://stock.naver.com/research/invest"
-  },
-  {
-   "cat": "invest",
-   "category": "투자전략",
-   "nid": "41217",
-   "title": "[Global ETF] ETF 트렌드 & 포트폴리오: 연말 리밸런싱 수혜 기대와 섹터 무게중심 다변화",
-   "brokerName": "하나증권",
-   "writeDate": "2026-12-22",
-   "readCount": "2529",
-   "topics": [
-    "달러",
-    "반도체",
-    "채권"
-   ],
-   "page_url": "https://stock.naver.com/research/invest"
-  },
-  {
-   "cat": "invest",
-   "category": "투자전략",
-   "nid": "41216",
-   "title": "[IBKS Daily] Start with IBKS(2026.12.22) 피지컬 AI 기대에 현대차 15% 급등",
-   "brokerName": "IBK투자증권",
-   "writeDate": "2026-12-22",
-   "readCount": "863",
-   "topics": [
-    "수출",
-    "반도체",
-    "AI",
-    "중국",
-    "외국인 매도",
-    "반등",
-    "정책·세제"
-   ],
-   "page_url": "https://stock.naver.com/research/invest"
-  },
-  {
-   "cat": "invest",
-   "category": "투자전략",
-   "nid": "41215",
-   "title": "상반기를 이끌어갈 주도주가 결정될 승부처, 1월초",
-   "brokerName": "신한투자증권",
-   "writeDate": "2026-12-22",
-   "readCount": "1059",
-   "topics": [
-    "달러",
-    "반도체",
-    "AI",
-    "변동성"
-   ],
-   "page_url": "https://stock.naver.com/research/invest"
-  },
-  {
-   "cat": "invest",
-   "category": "투자전략",
-   "nid": "41214",
-   "title": "12/22, 대중 반도체 수출 규제 강화와 장비주 약세",
-   "brokerName": "키움증권",
-   "writeDate": "2026-12-22",
-   "readCount": "986",
-   "topics": [
-    "금리",
-    "수출",
-    "반도체",
-    "AI",
-    "관세·무역",
-    "중국",
-    "채권",
-    "반등"
-   ],
-   "page_url": "https://stock.naver.com/research/invest"
-  },
-  {
-   "cat": "invest",
-   "category": "투자전략",
-   "nid": "41213",
-   "title": "12/22 달러, 증시 상승에 하락",
-   "brokerName": "키움증권",
-   "writeDate": "2026-12-22",
-   "readCount": "882",
-   "topics": [
-    "금리",
-    "금리 인상",
-    "연준",
-    "달러",
-    "엔화",
-    "물가",
-    "중국"
-   ],
-   "page_url": "https://stock.naver.com/research/invest"
-  },
-  {
-   "cat": "invest",
-   "category": "투자전략",
-   "nid": "41212",
-   "title": "[New K-ETF] 글로벌 메모리반도체 TOP10",
-   "brokerName": "하나증권",
-   "writeDate": "2026-12-21",
-   "readCount": "1419",
-   "topics": [
-    "달러",
-    "반도체",
-    "AI",
-    "중국",
-    "지정학"
-   ],
-   "page_url": "https://stock.naver.com/research/invest"
-  },
-  {
-   "cat": "invest",
-   "category": "투자전략",
-   "nid": "41211",
-   "title": "[펀드 플로우 Weekly] 지수 정기변경 앞둔 패시브 순유입, 연말 분배금에 액티브는 대거 순유출",
-   "brokerName": "유안타증권",
-   "writeDate": "2026-12-21",
-   "readCount": "1251",
-   "topics": [
-    "금리",
-    "금리 인상",
-    "연준",
-    "채권"
-   ],
-   "page_url": "https://stock.naver.com/research/invest"
-  },
-  {
-   "cat": "invest",
-   "category": "투자전략",
-   "nid": "41210",
-   "title": "[Quant Comment] 국내외 주간 이익 동향 체크",
-   "brokerName": "하나증권",
-   "writeDate": "2026-12-21",
-   "readCount": "4198",
-   "topics": [
-    "반등",
-    "실적",
-    "지정학"
    ],
    "page_url": "https://stock.naver.com/research/invest"
   },
   {
    "cat": "industry",
    "category": "산업분석",
+   "nid": "47656",
+   "title": "항상 엔진을 켜둘게",
+   "brokerName": "대신증권",
+   "writeDate": "2026-12-24",
+   "analystName": "이지니",
+   "industryKoreanName": "기타",
+   "readCount": "418",
+   "topics": [
+    "중국"
+   ],
+   "page_url": "https://stock.naver.com/research/industry"
+  },
+  {
+   "cat": "industry",
+   "category": "산업분석",
+   "nid": "47655",
+   "title": "[IBKS Daily] 인터넷/게임",
+   "brokerName": "IBK투자증권",
+   "writeDate": "2026-12-24",
+   "analystName": "이승훈",
+   "industryKoreanName": "인터넷포탈",
+   "readCount": "401",
+   "topics": [],
+   "page_url": "https://stock.naver.com/research/industry"
+  },
+  {
+   "cat": "industry",
+   "category": "산업분석",
+   "nid": "47654",
+   "title": "해약환급금준비금, 구조적 할인 요인 완화 기대",
+   "brokerName": "하나증권",
+   "writeDate": "2026-12-24",
+   "analystName": "고연수",
+   "industryKoreanName": "보험",
+   "readCount": "311",
+   "topics": [],
+   "page_url": "https://stock.naver.com/research/industry"
+  },
+  {
+   "cat": "industry",
+   "category": "산업분석",
+   "nid": "47653",
+   "title": "요금인하 2.5조원은 여전히 크다",
+   "brokerName": "하나증권",
+   "writeDate": "2026-12-24",
+   "analystName": "유재선",
+   "industryKoreanName": "유틸리티",
+   "readCount": "340",
+   "topics": [
+    "금리 인하",
+    "금리 인상",
+    "환율",
+    "달러",
+    "유가",
+    "실적",
+    "부동산",
+    "정책·세제"
+   ],
+   "page_url": "https://stock.naver.com/research/industry"
+  },
+  {
+   "cat": "industry",
+   "category": "산업분석",
+   "nid": "47652",
+   "title": "안녕하세요 데일리에요(로봇/방산/조선)",
+   "brokerName": "유진투자증권",
+   "writeDate": "2026-12-24",
+   "analystName": "양승윤",
+   "industryKoreanName": "기타",
+   "readCount": "665",
+   "topics": [],
+   "page_url": "https://stock.naver.com/research/industry"
+  },
+  {
+   "cat": "industry",
+   "category": "산업분석",
+   "nid": "47651",
+   "title": "FDA 허가에서 보험급여까지 RAPID 하게",
+   "brokerName": "유진투자증권",
+   "writeDate": "2026-12-24",
+   "analystName": "이다빈",
+   "industryKoreanName": "기타",
+   "readCount": "371",
+   "topics": [
+    "정책·세제"
+   ],
+   "page_url": "https://stock.naver.com/research/industry"
+  },
+  {
+   "cat": "industry",
+   "category": "산업분석",
+   "nid": "47650",
+   "title": "스페이스 X, 스타십 1·2단 완전 회수 성공",
+   "brokerName": "유진투자증권",
+   "writeDate": "2026-12-24",
+   "analystName": "정의훈",
+   "industryKoreanName": "기타",
+   "readCount": "452",
+   "topics": [],
+   "page_url": "https://stock.naver.com/research/industry"
+  },
+  {
+   "cat": "industry",
+   "category": "산업분석",
+   "nid": "47649",
+   "title": "[Europe Tracker] 유럽 11월 BEV YoY +61.9%, YTD 점유율 24.2%까지 확대",
+   "brokerName": "IBK투자증권",
+   "writeDate": "2026-12-24",
+   "analystName": "이현욱",
+   "industryKoreanName": "자동차",
+   "readCount": "630",
+   "topics": [
+    "중국"
+   ],
+   "page_url": "https://stock.naver.com/research/industry"
+  },
+  {
+   "cat": "industry",
+   "category": "산업분석",
+   "nid": "47648",
+   "title": "[Europe Tracker] 유럽 자동차 10월: BEV YoY +61.4%, YTD 점유율 23.4%로 확대",
+   "brokerName": "IBK투자증권",
+   "writeDate": "2026-12-24",
+   "analystName": "이현욱",
+   "industryKoreanName": "자동차",
+   "readCount": "395",
+   "topics": [
+    "중국"
+   ],
+   "page_url": "https://stock.naver.com/research/industry"
+  },
+  {
+   "cat": "industry",
+   "category": "산업분석",
+   "nid": "47647",
+   "title": "리튬: 우려는 앞섰고 남은 건 회복",
+   "brokerName": "한화투자증권",
+   "writeDate": "2026-12-23",
+   "analystName": "권지우",
+   "industryKoreanName": "철강금속",
+   "readCount": "2816",
+   "topics": [
+    "수출",
+    "중국",
+    "반등"
+   ],
+   "page_url": "https://stock.naver.com/research/industry"
+  },
+  {
+   "cat": "industry",
+   "category": "산업분석",
    "nid": "47646",
-   "title": "CES 2027에서 로봇과 함께 부각될 자율주행",
+   "title": "CES 2027에서 로봇과 함께 부각될 '자율주행'",
    "brokerName": "한화투자증권",
    "writeDate": "2026-12-23",
    "analystName": "김성래",
    "industryKoreanName": "자동차",
-   "readCount": "317",
+   "readCount": "2457",
    "topics": [],
    "page_url": "https://stock.naver.com/research/industry"
   },
@@ -923,7 +1126,7 @@
    "writeDate": "2026-12-23",
    "analystName": "엄수진",
    "industryKoreanName": "기타",
-   "readCount": "257",
+   "readCount": "3261",
    "topics": [],
    "page_url": "https://stock.naver.com/research/industry"
   },
@@ -936,7 +1139,7 @@
    "writeDate": "2026-12-23",
    "analystName": "이환욱",
    "industryKoreanName": "기타",
-   "readCount": "230",
+   "readCount": "2857",
    "topics": [
     "반등"
    ],
@@ -951,7 +1154,7 @@
    "writeDate": "2026-12-23",
    "analystName": "이승웅",
    "industryKoreanName": "통신",
-   "readCount": "265",
+   "readCount": "3059",
    "topics": [
     "AI"
    ],
@@ -966,7 +1169,7 @@
    "writeDate": "2026-12-23",
    "analystName": "형권훈",
    "industryKoreanName": "화장품",
-   "readCount": "327",
+   "readCount": "3074",
    "topics": [],
    "page_url": "https://stock.naver.com/research/industry"
   },
@@ -979,7 +1182,7 @@
    "writeDate": "2026-12-23",
    "analystName": "양승윤",
    "industryKoreanName": "기타",
-   "readCount": "523",
+   "readCount": "3371",
    "topics": [
     "달러",
     "반도체",
@@ -996,7 +1199,7 @@
    "writeDate": "2026-12-23",
    "analystName": "이승훈",
    "industryKoreanName": "인터넷포탈",
-   "readCount": "430",
+   "readCount": "2972",
    "topics": [
     "AI"
    ],
@@ -1011,7 +1214,7 @@
    "writeDate": "2026-12-23",
    "analystName": "장영임",
    "industryKoreanName": "은행",
-   "readCount": "372",
+   "readCount": "1555",
    "topics": [
     "금리 인하",
     "경기 둔화",
@@ -1029,7 +1232,7 @@
    "writeDate": "2026-12-23",
    "analystName": "박현진,권채윤",
    "industryKoreanName": "화장품",
-   "readCount": "491",
+   "readCount": "1728",
    "topics": [
     "수출"
    ],
@@ -1044,7 +1247,7 @@
    "writeDate": "2026-12-23",
    "analystName": "김소정",
    "industryKoreanName": "철강금속",
-   "readCount": "641",
+   "readCount": "3462",
    "topics": [
     "금리 인하",
     "관세·무역",
@@ -1061,7 +1264,7 @@
    "writeDate": "2026-12-22",
    "analystName": "이환욱",
    "industryKoreanName": "기타",
-   "readCount": "3006",
+   "readCount": "4935",
    "topics": [
     "반등"
    ],
@@ -1076,7 +1279,7 @@
    "writeDate": "2026-12-22",
    "analystName": "우도형",
    "industryKoreanName": "증권",
-   "readCount": "3529",
+   "readCount": "5539",
    "topics": [
     "반등"
    ],
@@ -1091,7 +1294,7 @@
    "writeDate": "2026-12-22",
    "analystName": "박세연",
    "industryKoreanName": "기타",
-   "readCount": "3087",
+   "readCount": "4997",
    "topics": [
     "반등"
    ],
@@ -1106,7 +1309,7 @@
    "writeDate": "2026-12-22",
    "analystName": "송선재",
    "industryKoreanName": "타이어",
-   "readCount": "3171",
+   "readCount": "5096",
    "topics": [
     "금리 인상",
     "경기 둔화",
@@ -1127,7 +1330,7 @@
    "writeDate": "2026-12-22",
    "analystName": "김승준",
    "industryKoreanName": "건설",
-   "readCount": "1817",
+   "readCount": "2353",
    "topics": [
     "반도체",
     "실적",
@@ -1144,7 +1347,7 @@
    "writeDate": "2026-12-22",
    "analystName": "양승윤",
    "industryKoreanName": "기타",
-   "readCount": "3627",
+   "readCount": "5644",
    "topics": [],
    "page_url": "https://stock.naver.com/research/industry"
   },
@@ -1157,7 +1360,7 @@
    "writeDate": "2026-12-22",
    "analystName": "김대성",
    "industryKoreanName": "조선",
-   "readCount": "3598",
+   "readCount": "5596",
    "topics": [
     "달러",
     "중국"
@@ -1173,7 +1376,7 @@
    "writeDate": "2026-12-22",
    "analystName": "고준혁",
    "industryKoreanName": "인터넷포탈",
-   "readCount": "2051",
+   "readCount": "2661",
    "topics": [
     "경기 둔화",
     "AI"
@@ -1189,7 +1392,7 @@
    "writeDate": "2026-12-22",
    "analystName": "황성현",
    "industryKoreanName": "석유화학",
-   "readCount": "1594",
+   "readCount": "2097",
    "topics": [
     "유가"
    ],
@@ -1204,7 +1407,7 @@
    "writeDate": "2026-12-22",
    "analystName": "이진명",
    "industryKoreanName": "기타",
-   "readCount": "1927",
+   "readCount": "2339",
    "topics": [
     "달러",
     "중국"
@@ -1220,7 +1423,7 @@
    "writeDate": "2026-12-22",
    "analystName": "김소정",
    "industryKoreanName": "철강금속",
-   "readCount": "1522",
+   "readCount": "1898",
    "topics": [
     "금리",
     "달러",
@@ -1243,7 +1446,7 @@
    "writeDate": "2026-12-22",
    "analystName": "이승훈",
    "industryKoreanName": "인터넷포탈",
-   "readCount": "3092",
+   "readCount": "4786",
    "topics": [
     "AI"
    ],
@@ -1258,7 +1461,7 @@
    "writeDate": "2026-12-22",
    "analystName": "이현욱",
    "industryKoreanName": "기타",
-   "readCount": "3610",
+   "readCount": "5455",
    "topics": [
     "반도체",
     "AI"
@@ -1274,7 +1477,7 @@
    "writeDate": "2026-12-21",
    "analystName": "고의영,박정하",
    "industryKoreanName": "반도체",
-   "readCount": "3613",
+   "readCount": "3957",
    "topics": [
     "물가",
     "경기 둔화",
@@ -1294,7 +1497,7 @@
    "writeDate": "2026-12-21",
    "analystName": "박수영",
    "industryKoreanName": "기타",
-   "readCount": "5329",
+   "readCount": "6842",
    "topics": [
     "중국"
    ],
@@ -1309,7 +1512,7 @@
    "writeDate": "2026-12-21",
    "analystName": "박세연",
    "industryKoreanName": "기타",
-   "readCount": "5476",
+   "readCount": "6993",
    "topics": [],
    "page_url": "https://stock.naver.com/research/industry"
   },
@@ -1322,7 +1525,7 @@
    "writeDate": "2026-12-21",
    "analystName": "최윤영",
    "industryKoreanName": "기타",
-   "readCount": "4938",
+   "readCount": "6428",
    "topics": [
     "채권"
    ],
@@ -1337,7 +1540,7 @@
    "writeDate": "2026-12-21",
    "analystName": "김도하",
    "industryKoreanName": "은행",
-   "readCount": "5093",
+   "readCount": "6583",
    "topics": [
     "경기 둔화",
     "채권",
@@ -1355,7 +1558,7 @@
    "writeDate": "2026-12-21",
    "analystName": "김록호",
    "industryKoreanName": "반도체",
-   "readCount": "2576",
+   "readCount": "2862",
    "topics": [
     "반도체",
     "중국",
@@ -1373,7 +1576,7 @@
    "writeDate": "2026-12-21",
    "analystName": "박성봉",
    "industryKoreanName": "철강금속",
-   "readCount": "1980",
+   "readCount": "2147",
    "topics": [
     "금리",
     "금리 인상",
@@ -1381,172 +1584,6 @@
     "달러",
     "중국",
     "변동성"
-   ],
-   "page_url": "https://stock.naver.com/research/industry"
-  },
-  {
-   "cat": "industry",
-   "category": "산업분석",
-   "nid": "47615",
-   "title": "아시아에서 입지가 좁아지는 중동 산유국",
-   "brokerName": "하나증권",
-   "writeDate": "2026-12-21",
-   "analystName": "윤재성",
-   "industryKoreanName": "에너지",
-   "readCount": "2056",
-   "topics": [
-    "유가",
-    "지정학"
-   ],
-   "page_url": "https://stock.naver.com/research/industry"
-  },
-  {
-   "cat": "industry",
-   "category": "산업분석",
-   "nid": "47614",
-   "title": "하나 Biweekly 제약/바이오: SABCS, ASH 등 연간 주요 학회도 종료",
-   "brokerName": "하나증권",
-   "writeDate": "2026-12-21",
-   "analystName": "김선아",
-   "industryKoreanName": "바이오",
-   "readCount": "2011",
-   "topics": [
-    "금리 인하"
-   ],
-   "page_url": "https://stock.naver.com/research/industry"
-  },
-  {
-   "cat": "industry",
-   "category": "산업분석",
-   "nid": "47613",
-   "title": "반도체 업종 Update: Micron이 답한 것",
-   "brokerName": "유안타증권",
-   "writeDate": "2026-12-21",
-   "analystName": "백길현",
-   "industryKoreanName": "반도체",
-   "readCount": "5731",
-   "topics": [
-    "달러",
-    "경기 둔화",
-    "수출",
-    "반도체",
-    "실적"
-   ],
-   "page_url": "https://stock.naver.com/research/industry"
-  },
-  {
-   "cat": "industry",
-   "category": "산업분석",
-   "nid": "47612",
-   "title": "우려와 달리 defensive 매력은 여전하지만...",
-   "brokerName": "하나증권",
-   "writeDate": "2026-12-21",
-   "analystName": "최정욱",
-   "industryKoreanName": "은행",
-   "readCount": "1938",
-   "topics": [
-    "금리",
-    "한은",
-    "변동성"
-   ],
-   "page_url": "https://stock.naver.com/research/industry"
-  },
-  {
-   "cat": "industry",
-   "category": "산업분석",
-   "nid": "47611",
-   "title": "긍부정 요인 상존, 주가는 호재에 민감한 가격대",
-   "brokerName": "하나증권",
-   "writeDate": "2026-12-21",
-   "analystName": "김현수",
-   "industryKoreanName": "기타",
-   "readCount": "2001",
-   "topics": [
-    "AI",
-    "관세·무역",
-    "중국",
-    "반등",
-    "실적",
-    "정책·세제"
-   ],
-   "page_url": "https://stock.naver.com/research/industry"
-  },
-  {
-   "cat": "industry",
-   "category": "산업분석",
-   "nid": "47610",
-   "title": "신한 플랫폼팀 WEEKLY: 돈이 되는 오지랖 (12월 3주차)",
-   "brokerName": "신한투자증권",
-   "writeDate": "2026-12-21",
-   "analystName": "지인해,고준혁,김아람,김효원",
-   "industryKoreanName": "미디어",
-   "readCount": "4716",
-   "topics": [
-    "달러",
-    "중국",
-    "지정학"
-   ],
-   "page_url": "https://stock.naver.com/research/industry"
-  },
-  {
-   "cat": "industry",
-   "category": "산업분석",
-   "nid": "47609",
-   "title": "미국 배터리 시장 확대로 K배터리 매력 높아져",
-   "brokerName": "유진투자증권",
-   "writeDate": "2026-12-21",
-   "analystName": "한병화",
-   "industryKoreanName": "기타",
-   "readCount": "5211",
-   "topics": [
-    "경기 둔화",
-    "관세·무역",
-    "중국",
-    "정책·세제"
-   ],
-   "page_url": "https://stock.naver.com/research/industry"
-  },
-  {
-   "cat": "industry",
-   "category": "산업분석",
-   "nid": "47608",
-   "title": "안녕하세요 위클리에요(로봇/방산/조선/항공/해운) - 2026/12/14~2026/12/20",
-   "brokerName": "유진투자증권",
-   "writeDate": "2026-12-21",
-   "analystName": "양승윤",
-   "industryKoreanName": "기타",
-   "readCount": "4945",
-   "topics": [
-    "금리 인하",
-    "AI"
-   ],
-   "page_url": "https://stock.naver.com/research/industry"
-  },
-  {
-   "cat": "industry",
-   "category": "산업분석",
-   "nid": "47607",
-   "title": "PJM·ERCOT, 데이터센터에 FTM 비용 15년간 청구",
-   "brokerName": "DS투자증권",
-   "writeDate": "2026-12-21",
-   "analystName": "허준서",
-   "industryKoreanName": "에너지",
-   "readCount": "4951",
-   "topics": [],
-   "page_url": "https://stock.naver.com/research/industry"
-  },
-  {
-   "cat": "industry",
-   "category": "산업분석",
-   "nid": "47606",
-   "title": "주가 누르기 방지법 - 어떤 그룹이 먼저 움직일까?",
-   "brokerName": "DS투자증권",
-   "writeDate": "2026-12-21",
-   "analystName": "김수현",
-   "industryKoreanName": "지주회사",
-   "readCount": "4984",
-   "topics": [
-    "부동산"
    ],
    "page_url": "https://stock.naver.com/research/industry"
   }
@@ -1563,7 +1600,7 @@
    "itemName": "대한항공",
    "goalPrice": "45000",
    "opinionText": "Buy",
-   "readCount": "272",
+   "readCount": "4721",
    "topics": [
     "실적"
    ],
@@ -1581,7 +1618,7 @@
    "itemName": "삼성전자",
    "goalPrice": "350000",
    "opinionText": "매수",
-   "readCount": "3271",
+   "readCount": "18095",
    "topics": [
     "환율",
     "달러",
@@ -1600,7 +1637,7 @@
    "itemCode": "237690",
    "itemName": "에스티팜",
    "opinionText": "없음",
-   "readCount": "974",
+   "readCount": "4352",
    "topics": [
     "달러",
     "실적"
@@ -1619,7 +1656,7 @@
    "itemName": "삼성전기",
    "goalPrice": "1900000",
    "opinionText": "매수",
-   "readCount": "21913",
+   "readCount": "23301",
    "topics": [
     "환율",
     "달러",
@@ -1639,7 +1676,7 @@
    "itemName": "삼성전자",
    "goalPrice": "530000",
    "opinionText": "매수",
-   "readCount": "33920",
+   "readCount": "37131",
    "topics": [
     "금리 인하",
     "환율",
@@ -1660,7 +1697,7 @@
    "itemName": "삼성전자",
    "goalPrice": "400000",
    "opinionText": "Buy",
-   "readCount": "24624",
+   "readCount": "27295",
    "topics": [
     "경기 둔화",
     "반도체",
@@ -1668,42 +1705,6 @@
    ],
    "page_url": "https://stock.naver.com/research/company",
    "group": "보유"
-  },
-  {
-   "cat": "company",
-   "category": "종목분석",
-   "nid": "98821",
-   "title": "버드, 날개를 달아줘",
-   "brokerName": "하나증권",
-   "writeDate": "2026-12-17",
-   "itemCode": "035420",
-   "itemName": "NAVER",
-   "goalPrice": "260000",
-   "opinionText": "Buy",
-   "readCount": "13567",
-   "topics": [
-    "AI",
-    "정책·세제"
-   ],
-   "page_url": "https://stock.naver.com/research/company",
-   "group": "후보"
-  },
-  {
-   "cat": "company",
-   "category": "종목분석",
-   "nid": "98775",
-   "title": "1조 원 물류 투자, 커머스 성장의 지속성을 높인다",
-   "brokerName": "IBK투자증권",
-   "writeDate": "2026-12-15",
-   "itemCode": "035420",
-   "itemName": "NAVER",
-   "opinionText": "없음",
-   "readCount": "14960",
-   "topics": [
-    "실적"
-   ],
-   "page_url": "https://stock.naver.com/research/company",
-   "group": "후보"
   },
   {
    "cat": "company",
@@ -1716,7 +1717,7 @@
    "itemName": "삼성전자",
    "goalPrice": "270000",
    "opinionText": "Buy",
-   "readCount": "58829",
+   "readCount": "60800",
    "topics": [
     "반도체",
     "중국",
@@ -1736,7 +1737,7 @@
    "itemName": "솔브레인",
    "goalPrice": "400000",
    "opinionText": "Buy",
-   "readCount": "7216",
+   "readCount": "7374",
    "topics": [
     "환율",
     "달러",
@@ -1757,7 +1758,7 @@
    "itemName": "SK스퀘어",
    "goalPrice": "1200000",
    "opinionText": "매수",
-   "readCount": "36942",
+   "readCount": "37274",
    "topics": [
     "실적"
    ],
@@ -1775,10 +1776,32 @@
    "itemName": "티씨케이",
    "goalPrice": "310000",
    "opinionText": "Buy",
-   "readCount": "10657",
+   "readCount": "10751",
    "topics": [
     "환율",
     "달러",
+    "실적"
+   ],
+   "page_url": "https://stock.naver.com/research/company",
+   "group": "후보"
+  },
+  {
+   "cat": "company",
+   "category": "종목분석",
+   "nid": "98482",
+   "title": "3Q26 Re: 놀라운 수익성의 연속",
+   "brokerName": "DS투자증권",
+   "writeDate": "2026-11-25",
+   "itemCode": "007660",
+   "itemName": "이수페타시스",
+   "goalPrice": "120000",
+   "opinionText": "매수",
+   "readCount": "18773",
+   "topics": [
+    "금리 인상",
+    "환율",
+    "달러",
+    "중국",
     "실적"
    ],
    "page_url": "https://stock.naver.com/research/company",
@@ -1795,7 +1818,7 @@
    "itemName": "솔브레인",
    "goalPrice": "420000",
    "opinionText": "Buy",
-   "readCount": "6938",
+   "readCount": "7063",
    "topics": [
     "환율",
     "반도체",
@@ -1815,7 +1838,7 @@
    "itemName": "알테오젠",
    "goalPrice": "400000",
    "opinionText": "Buy",
-   "readCount": "23394",
+   "readCount": "23768",
    "topics": [
     "환율",
     "달러",
@@ -1835,7 +1858,7 @@
    "itemName": "알테오젠",
    "goalPrice": "410000",
    "opinionText": "Buy",
-   "readCount": "14952",
+   "readCount": "15239",
    "topics": [
     "금리 인하"
    ],
@@ -1853,7 +1876,7 @@
    "itemName": "대한항공",
    "goalPrice": "40000",
    "opinionText": "Buy",
-   "readCount": "9765",
+   "readCount": "10024",
    "topics": [
     "환율",
     "달러",
@@ -1870,30 +1893,31 @@
  "company_index_mode": "page",
  "company_scanned": 510,
  "topic_counts": {
-  "반도체": 34,
-  "AI": 28,
-  "수출": 25,
-  "금리": 24,
-  "중국": 19,
-  "금리 인상": 16,
-  "물가": 15,
-  "달러": 15,
-  "유가": 12,
-  "변동성": 12,
-  "경기 둔화": 11,
-  "지정학": 11,
-  "채권": 11,
-  "연준": 10,
-  "실적": 10,
-  "반등": 9,
-  "관세·무역": 8,
+  "반도체": 36,
+  "수출": 31,
+  "물가": 23,
+  "중국": 23,
+  "AI": 21,
+  "금리": 19,
+  "반등": 16,
+  "경기 둔화": 15,
+  "유가": 15,
+  "변동성": 14,
+  "금리 인상": 13,
+  "달러": 12,
+  "연준": 11,
+  "관세·무역": 11,
+  "지정학": 10,
+  "환율": 7,
   "엔화": 7,
+  "채권": 6,
+  "실적": 5,
   "정책·세제": 5,
-  "환율": 5,
   "금리 인하": 4,
+  "고용": 4,
   "부동산": 4,
   "외국인 매도": 3,
   "한은": 1,
-  "고용": 1
+  "외국인 매수": 1
  }
 }
