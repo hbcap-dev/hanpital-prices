@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T10:55:07+09:00",
+ "updated_at": "2026-12-28T10:47:47+09:00",
  "source": "FRED (St. Louis Fed)",
  "items": [
   {
@@ -56,9 +56,9 @@
    "id": "DFEDTARU",
    "name": "연준 기준금리 상단",
    "unit": "%",
-   "date": "2026-12-24",
+   "date": "2026-12-27",
    "value": 4.25,
-   "prev_date": "2026-12-23",
+   "prev_date": "2026-12-26",
    "prev": 4.25,
    "url": "https://fred.stlouisfed.org/series/DFEDTARU"
   },
